@@ -1,0 +1,20 @@
+{
+    "Experiment ID": "extended_nested_cv_v1",
+    "Analysis Phase": "development",
+    "Rows": 21940,
+    "SHAP Scale": "ln(G8)",
+    "Highest Mean-SHAP Industry": "B – Mining & quarrying",
+    "Lowest Mean-SHAP Industry": "S – Other services",
+    "Highest Mean-SHAP Occupation": "Managers",
+    "Lowest Mean-SHAP Occupation": "Skilled Agricultural Workers",
+    "Highest Mean-SHAP Education": "Tertiary",
+    "Peak Mean-SHAP Age Band": "[50, 55)",
+    "Industry Groups With N Below 100": [
+        "R – Arts & recreation"
+    ],
+    "Held-Out Data Used": false,
+    "Model Training Performed": false,
+    "Hyperparameter Tuning Performed": false,
+    "Causal Interpretation": false,
+    "Completed UTC": "2026-11-10T06:04:32.657924+00:00"
+}

@@ -1,0 +1,137 @@
+source,code,group,n
+Occupation_2D,1,Armed Forces,91
+Occupation_2D,2,Armed Forces,11
+Occupation_2D,3,Armed Forces,7
+Occupation_2D,11,Managers,219
+Occupation_2D,12,Managers,164
+Occupation_2D,13,Managers,104
+Occupation_2D,14,Managers,72
+Occupation_2D,15,Managers,14
+Occupation_2D,16,Managers,60
+Occupation_2D,21,Professionals,424
+Occupation_2D,22,Professionals,270
+Occupation_2D,23,Professionals,1784
+Occupation_2D,24,Professionals,913
+Occupation_2D,25,Professionals,154
+Occupation_2D,26,Professionals,42
+Occupation_2D,27,Professionals,28
+Occupation_2D,28,Professionals,84
+Occupation_2D,29,Professionals,41
+Occupation_2D,31,Technicians and Associate Professionals,1514
+Occupation_2D,32,Technicians and Associate Professionals,588
+Occupation_2D,33,Technicians and Associate Professionals,557
+Occupation_2D,34,Technicians and Associate Professionals,9
+Occupation_2D,35,Technicians and Associate Professionals,188
+Occupation_2D,36,Technicians and Associate Professionals,126
+Occupation_2D,37,Technicians and Associate Professionals,101
+Occupation_2D,41,Clerical Support Workers,1522
+Occupation_2D,42,Clerical Support Workers,301
+Occupation_2D,43,Clerical Support Workers,573
+Occupation_2D,44,Clerical Support Workers,203
+Occupation_2D,51,Service and Sales Workers,850
+Occupation_2D,52,Service and Sales Workers,2554
+Occupation_2D,53,Service and Sales Workers,337
+Occupation_2D,54,Service and Sales Workers,1164
+Occupation_2D,61,Skilled Agricultural Workers,133
+Occupation_2D,62,Skilled Agricultural Workers,68
+Occupation_2D,63,Skilled Agricultural Workers,40
+Occupation_2D,71,Craft and Related Trades Workers,432
+Occupation_2D,72,Craft and Related Trades Workers,616
+Occupation_2D,73,Craft and Related Trades Workers,40
+Occupation_2D,74,Craft and Related Trades Workers,288
+Occupation_2D,75,Craft and Related Trades Workers,55
+Occupation_2D,76,Craft and Related Trades Workers,121
+Occupation_2D,81,Plant and Machine Operators,1208
+Occupation_2D,82,Plant and Machine Operators,142
+Occupation_2D,83,Plant and Machine Operators,1524
+Occupation_2D,91,Elementary Occupations,429
+Occupation_2D,92,Elementary Occupations,497
+Occupation_2D,93,Elementary Occupations,535
+Occupation_2D,94,Elementary Occupations,155
+Occupation_2D,95,Elementary Occupations,26
+Occupation_2D,96,Elementary Occupations,562
+Industry_2D,1,A,722
+Industry_2D,2,A,46
+Industry_2D,3,A,61
+Industry_2D,5,B,6
+Industry_2D,6,B,68
+Industry_2D,7,B,4
+Industry_2D,8,B,28
+Industry_2D,9,B,80
+Industry_2D,10,C,655
+Industry_2D,11,C,23
+Industry_2D,12,C,1
+Industry_2D,13,C,32
+Industry_2D,14,C,61
+Industry_2D,15,C,14
+Industry_2D,16,C,177
+Industry_2D,17,C,106
+Industry_2D,18,C,87
+Industry_2D,19,C,52
+Industry_2D,20,C,147
+Industry_2D,21,C,45
+Industry_2D,22,C,307
+Industry_2D,23,C,126
+Industry_2D,24,C,135
+Industry_2D,25,C,164
+Industry_2D,26,C,1001
+Industry_2D,27,C,111
+Industry_2D,28,C,75
+Industry_2D,29,C,148
+Industry_2D,30,C,61
+Industry_2D,31,C,172
+Industry_2D,32,C,73
+Industry_2D,33,C,110
+Industry_2D,35,D,176
+Industry_2D,36,E,66
+Industry_2D,37,E,11
+Industry_2D,38,E,86
+Industry_2D,39,E,3
+Industry_2D,41,F,917
+Industry_2D,42,F,175
+Industry_2D,43,F,359
+Industry_2D,45,G,778
+Industry_2D,46,G,448
+Industry_2D,47,G,2353
+Industry_2D,49,H,632
+Industry_2D,50,H,47
+Industry_2D,51,H,46
+Industry_2D,52,H,250
+Industry_2D,53,H,166
+Industry_2D,55,I,318
+Industry_2D,56,I,1200
+Industry_2D,58,J,35
+Industry_2D,59,J,15
+Industry_2D,60,J,20
+Industry_2D,61,J,122
+Industry_2D,62,J,113
+Industry_2D,63,J,16
+Industry_2D,64,K,401
+Industry_2D,65,K,130
+Industry_2D,66,K,57
+Industry_2D,68,L,105
+Industry_2D,69,M,252
+Industry_2D,70,M,55
+Industry_2D,71,M,80
+Industry_2D,72,M,20
+Industry_2D,73,M,50
+Industry_2D,74,M,64
+Industry_2D,75,M,18
+Industry_2D,77,N,48
+Industry_2D,78,N,30
+Industry_2D,79,N,49
+Industry_2D,80,N,469
+Industry_2D,81,N,638
+Industry_2D,82,N,104
+Industry_2D,84,O,2171
+Industry_2D,85,P,2380
+Industry_2D,86,Q,1085
+Industry_2D,87,Q,25
+Industry_2D,88,Q,57
+Industry_2D,90,R,9
+Industry_2D,91,R,13
+Industry_2D,92,R,2
+Industry_2D,93,R,58
+Industry_2D,94,S,82
+Industry_2D,95,S,88
+Industry_2D,96,S,150

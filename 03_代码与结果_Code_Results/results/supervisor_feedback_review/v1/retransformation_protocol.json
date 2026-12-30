@@ -1,0 +1,23 @@
+{
+  "plan": "Replay archived Week 6 settings with both training targets and a training-only Duan factor.",
+  "families_replayed": [
+    "Decision Tree",
+    "Random Forest",
+    "XGBoost",
+    "LightGBM"
+  ],
+  "catboost_reference": "Week 7 fixed-parameter crossover",
+  "development_rows": 21940,
+  "folds": 5,
+  "holdout_evaluated": false,
+  "data_sha256": "17715dd51dbdf668cce1352df83ab6e029d42821d3d82bb8ad671dd5f6e527ab",
+  "setup_sha256": "bb0e3b87e1eac1661b2843fcaebcd1eef85e59a9493c6e6c1207949e0e618095",
+  "candidate_sha256": [
+    "a4922fff3a178b31677ef61680be00cceb8e3680a3c91ecd5cbac0f2c982ff85",
+    "f483610ef9e5e5a66d5e4df6347b1197821ee9fda5e10a3b76f6379e26eabacc",
+    "e4fdf8103923cb8766a30da47848225e49539ed5a3659292bc7acec864703673",
+    "0256849321a6143f7147f3a001e23c091bc1cf575e95afa4d64e26c58d32c02d",
+    "83995673ce07adc19d582c800fe73c18f3588a960ed581a424107f98ae85d2ad"
+  ],
+  "code_sha256": "a98e03abf21c6e3ff5f1e577e727d2c509c3cca38245a861f1eb2774127e57c8"
+}

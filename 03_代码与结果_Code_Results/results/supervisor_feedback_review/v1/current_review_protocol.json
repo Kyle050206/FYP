@@ -1,0 +1,23 @@
+{
+  "development_rows": 21940,
+  "holdout_evaluated": false,
+  "configuration_hash": "edd36b6c2d7bbfbe9353a0201e6a951b5a15cfb56d9c63e9ca447581d176a25e",
+  "development_sha256": "17715dd51dbdf668cce1352df83ab6e029d42821d3d82bb8ad671dd5f6e527ab",
+  "predictive_comparison": [
+    "CatBoost \u00b7 G8 \u00b7 Squared",
+    "CatBoost \u00b7 G8 \u00b7 Absolute",
+    "CatBoost \u00b7 ln(G8) \u00b7 Squared",
+    "CatBoost \u00b7 ln(G8) \u00b7 Absolute",
+    "XGBoost \u00b7 ln(G8) \u00b7 Squared"
+  ],
+  "duplicate_sensitivity": "Fixed final CatBoost settings for both targets and both split rules.",
+  "duplicate_fixed_settings": {
+    "depth": 8,
+    "iterations": 1200,
+    "l2_leaf_reg": 0.6017151754328816,
+    "learning_rate": 0.034839182064567396
+  },
+  "updated_shap_folds": [
+    4
+  ]
+}

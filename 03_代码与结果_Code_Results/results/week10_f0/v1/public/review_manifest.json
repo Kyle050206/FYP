@@ -1,0 +1,31 @@
+{
+  "scope": "F0 linear baselines and Week 5 appendix",
+  "holdout_scored": false,
+  "search_started_by_review": false,
+  "sha256": {
+    "notebook/week10_f0/__init__.py": "149ffe9a4fcf985a6f384c6600a8ef35395e46ed6f10ef2f628b233fbf7c2d3b",
+    "notebook/week10_f0/appendix.py": "e7fbc2096b2948b69a32d99d19e71bcffe45c066e899e1d49ab3e2c911b324bd",
+    "notebook/week10_f0/data.py": "82f285926867e405a9e5b3059c2dc4874f84a10de1f1440bbecae945b08b6353",
+    "notebook/week10_f0/linear.py": "65b2ad9420f92baa37a52db16b74a8fb28c2c7696b596fe46c1b144a89d0a3b5",
+    "notebook/week10_f0/protocol_config.json": "be5a211e5236e7523bd626e8f7d40489a04e2a5d6a9920ff7794a4c7e200b766",
+    "notebook/week10_f0/verify.py": "3344950a8e352eeb70d9187ba8d9e1b896cf38b87e0f0385dcc1fc0c280cadd8",
+    "notebook/week10_f0_baselines.ipynb": "5c1e55367e15e0d98a3577cbd3e3869528a50acf773d3576fb79ee9f8bcbccfc",
+    "notebook/week10_f0_review.py": "0e0e81a72605cf4dc744313f06126f1ffcffa9f98be632e7270fc94a65c2b893",
+    "requirements-week10-f0.txt": "5245335392ad7217a866c844ca6f60e0d99d0534d8108776852712cdf6a9e2d0",
+    "results/week10_f0/v1/public/crosswalk.csv": "61927cd284fb46bdbe1bdb62e0d4897d69c37ddea1bfe067bfe6b728c56e2f4f",
+    "results/week10_f0/v1/public/duplicates.csv": "08e5371cdcf95d6a97a7b03afd4af870e01b32d17930202cfe389f0f0a77dfff",
+    "results/week10_f0/v1/public/group_sizes.csv": "3f11808fd98cc28ac6c878a23ac4c70e656b9b767c04afdc0efed8f9c898b24c",
+    "results/week10_f0/v1/public/historical_linear_check.csv": "2ef6b4c201b79cdaf98e44a3d1d7a6c0dfcefd700c382b26f6f9dce823b3bb9a",
+    "results/week10_f0/v1/public/inputs.csv": "754fd135f3969bb8a16fb88e89f03f8cd7e1414b23f23c9f2f82edaa608677a3",
+    "results/week10_f0/v1/public/linear_checks.csv": "3c14e00b4301de37d3715817cac17d8f42ff0fcd0540bc35359d32d82a28ec8e",
+    "results/week10_f0/v1/public/linear_contrasts.csv": "e48cd457c84e3311c3c7602823887f0cdf5e6099bfa2792dfc195aabd4992789",
+    "results/week10_f0/v1/public/linear_correction.csv": "2eb5db930060d8a5b502c40a19a617a0b18c7f2d37b50b481d1bdc65e3e0b9ae",
+    "results/week10_f0/v1/public/linear_folds.csv": "8ba517d516d09b8386e8ee12370b6bf247702551710902bd4be2503e4c1fc9fa",
+    "results/week10_f0/v1/public/linear_inner.csv": "21d3e69d46c6d94d8ec507da23aa8cc0ab9763066be837bceac9af3dbe8229a3",
+    "results/week10_f0/v1/public/linear_log_gain.png": "3903aac002af5f5c5bd30d37d5d869302cb574e961847816d7d79db257dfb49b",
+    "results/week10_f0/v1/public/linear_scores.csv": "deab06b9535fbac026071b1d5057a83adbf7e2b494407399f8f3f3d5a1a34cbd",
+    "results/week10_f0/v1/public/partitions.csv": "f298556b9c3f9c16742074d9fde8b8f2119ea31d6020ef488aac146b88997370",
+    "results/week10_f0/v1/public/week5_appendix.csv": "cadf16c401233f7e098cbf1dafb21e2f45510907fe143c29c83c89c2a297950d",
+    "results/week10_f0/v1/public/week5_appendix_folds.csv": "2363a9dd9e08a0f0b8eebd97a289cd9194f08986c4e5ef8696479eab34ebf16b"
+  }
+}

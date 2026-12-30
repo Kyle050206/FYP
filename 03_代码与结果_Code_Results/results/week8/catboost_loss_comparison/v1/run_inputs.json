@@ -1,0 +1,83 @@
+{
+  "protocol": "archived 48-candidate raw and log RMSE winners shared within each outer fold",
+  "targets": [
+    "Original G8",
+    "ln(G8)"
+  ],
+  "losses": [
+    "RMSE",
+    "MAE"
+  ],
+  "development_rows": 21940,
+  "test_evaluated": false,
+  "loader_setup_sha256": "bb0e3b87e1eac1661b2843fcaebcd1eef85e59a9493c6e6c1207949e0e618095",
+  "development_sha256": "17715dd51dbdf668cce1352df83ab6e029d42821d3d82bb8ad671dd5f6e527ab",
+  "archived_48_summary_sha256": "45977c6135015d5996b548db9d8aa01cc4a19f9c3dfb54bdbf32870806437d2a",
+  "per_fold_candidates": {
+    "1": [
+      {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      },
+      {
+        "depth": 8,
+        "iterations": 1200,
+        "l2_leaf_reg": 0.6017151754328816,
+        "learning_rate": 0.034839182064567396
+      }
+    ],
+    "2": [
+      {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      },
+      {
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.9380132456492092,
+        "learning_rate": 0.017684407319803166
+      }
+    ],
+    "3": [
+      {
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.9380132456492092,
+        "learning_rate": 0.017684407319803166
+      },
+      {
+        "depth": 8,
+        "iterations": 1200,
+        "l2_leaf_reg": 0.6017151754328816,
+        "learning_rate": 0.034839182064567396
+      }
+    ],
+    "4": [
+      {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      },
+      {
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 19.323015557669205,
+        "learning_rate": 0.06064824517126411
+      }
+    ],
+    "5": [
+      {
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.9380132456492092,
+        "learning_rate": 0.017684407319803166
+      }
+    ]
+  },
+  "experiment_sha256": "4dce27e740e2c0170d09ebc78b6e2edf25adc6d3c1d4eacb51826906aac5fb9d"
+}

@@ -1,0 +1,11 @@
+scheme,fold,validation_rows,exact_matches_in_training,reassigned_validation_rows
+Original folds,1,4388,48,0
+Original folds,2,4388,49,0
+Original folds,3,4388,40,0
+Original folds,4,4388,57,0
+Original folds,5,4388,43,0
+Exact records grouped,1,4440,0,52
+Exact records grouped,2,4402,0,32
+Exact records grouped,3,4386,0,18
+Exact records grouped,4,4364,0,16
+Exact records grouped,5,4348,0,1

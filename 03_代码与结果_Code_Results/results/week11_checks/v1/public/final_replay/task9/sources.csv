@@ -1,0 +1,11 @@
+fold,arm,draw,rounds,model_id,view,reference
+1,XGBoost_log_L1,18,2100,s1_XGBoost_log_L1_d18_r2100,selected,XGBoost_log_L1
+2,XGBoost_log_L1,18,2300,s2_XGBoost_log_L1_d18_r2300,selected,XGBoost_log_L1
+3,XGBoost_log_L1,18,2100,s3_XGBoost_log_L1_d18_r2100,selected,XGBoost_log_L1
+4,XGBoost_log_L1,18,2100,s4_XGBoost_log_L1_d18_r2100,selected,XGBoost_log_L1
+5,XGBoost_log_L1,18,2200,s5_XGBoost_log_L1_d18_r2200,selected,XGBoost_log_L1
+1,XGBoost_log_L1,18,2100,s1_XGBoost_log_L1_d18_r2100,joint,joint_primary
+2,CatBoost_log_L1,9,4800,s2_CatBoost_log_L1_d09_r4800,joint,joint_primary
+3,LightGBM_log_L1,15,2100,s3_LightGBM_log_L1_d15_r2100,joint,joint_primary
+4,XGBoost_log_L1,18,2100,s4_XGBoost_log_L1_d18_r2100,joint,joint_primary
+5,XGBoost_log_L1,18,2200,s5_XGBoost_log_L1_d18_r2200,joint,joint_primary

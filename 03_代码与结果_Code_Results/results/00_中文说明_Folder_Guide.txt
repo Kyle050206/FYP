@@ -1,0 +1,19 @@
+results 文件夹里有什么
+
+论文的数字从这两处来
+  week10_f0/v1/public        正式结果的汇总表（第 10 周）
+      study_v1/task7         各模型误差、选中的参数
+      study_v1/task8         换算方法、重复记录、加权
+      study_v1/task9         各工资段误差、分组误差、变量贡献
+  week11_checks/v1/public    补充实验和论文表格的汇总（第 11 周）
+      thesis_figures         第 10 版论文的图
+
+早期结果，只作参考
+  week6、week7、week8、week9、final_model_selection、supervisor_feedback_review、week10
+  最外层的 png 和 csv 是第 3、4 周的图和表
+
+不能外发，也不能上传 GitHub
+  所有叫 private 的文件夹，以及名字里有 predictions 的表：里面是每个人的工资或预测值
+
+为什么没改成中文
+  程序按这些名字读写结果，正式结果还有校验记录，改名后就对不上了。

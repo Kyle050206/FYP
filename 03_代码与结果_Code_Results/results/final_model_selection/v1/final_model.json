@@ -1,0 +1,21 @@
+{
+  "model": "CatBoost",
+  "target": "ln(G8)",
+  "training_loss": "MAE",
+  "target_column": "G8_Total_salaries_and_wages",
+  "prediction_back_transform": "exp",
+  "settings": {
+    "depth": 8,
+    "iterations": 1200,
+    "l2_leaf_reg": 0.6017151754328816,
+    "learning_rate": 0.034839182064567396
+  },
+  "training_rows": 21940,
+  "final_parameter_selection_inner_mae_rm": 748.1890705077022,
+  "selected_arm_development_oof_mae_rm": 743.2202001436474,
+  "development_p90_rm": 6155.100000000002,
+  "holdout_evaluated": false,
+  "holdout_rows_in_original_partition": 5485,
+  "protocol_sha256": "2c2688eca18b2800e165096eccef1aff1faf065fe83216f2804019a932aff0af",
+  "model_sha256": "11a707c7488770c9065a77ba0c1e291c44b2b080eee8f638c0b2604a481461d8"
+}

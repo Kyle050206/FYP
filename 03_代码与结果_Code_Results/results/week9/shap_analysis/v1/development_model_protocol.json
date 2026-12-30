@@ -1,0 +1,101 @@
+{
+  "analysis": "Week 9 development-fold SHAP",
+  "selection_rule": "Lowest pooled equal-weight RM MAE among the five archived candidates.",
+  "selected_configuration": "CatBoost, ln(G8), Absolute, direct exp to RM, F0",
+  "paired_configuration": "CatBoost, Original G8, Absolute, F0",
+  "primary_mae_rm": 744.046595434264,
+  "development_rows": 21940,
+  "folds": 5,
+  "week9_holdout_evaluated": false,
+  "features": [
+    "State",
+    "Strata",
+    "Sex",
+    "Age",
+    "Ethnic_Group",
+    "Marital_Status",
+    "Educational_Attainment",
+    "Occupation_Group",
+    "Industry_Section"
+  ],
+  "settings_by_fold": {
+    "1": {
+      "raw": {
+        "depth": 8,
+        "iterations": 1200,
+        "l2_leaf_reg": 0.6017151754328816,
+        "learning_rate": 0.034839182064567396
+      },
+      "log": {
+        "depth": 8,
+        "iterations": 1200,
+        "l2_leaf_reg": 0.6017151754328816,
+        "learning_rate": 0.034839182064567396
+      }
+    },
+    "2": {
+      "raw": {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      },
+      "log": {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      }
+    },
+    "3": {
+      "raw": {
+        "depth": 8,
+        "iterations": 1200,
+        "l2_leaf_reg": 0.6017151754328816,
+        "learning_rate": 0.034839182064567396
+      },
+      "log": {
+        "depth": 8,
+        "iterations": 1200,
+        "l2_leaf_reg": 0.6017151754328816,
+        "learning_rate": 0.034839182064567396
+      }
+    },
+    "4": {
+      "raw": {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      },
+      "log": {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      }
+    },
+    "5": {
+      "raw": {
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.9380132456492092,
+        "learning_rate": 0.017684407319803166
+      },
+      "log": {
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.9380132456492092,
+        "learning_rate": 0.017684407319803166
+      }
+    }
+  },
+  "catboost_version": "1.2.10",
+  "fit_seed": 42,
+  "development_sha256": "17715dd51dbdf668cce1352df83ab6e029d42821d3d82bb8ad671dd5f6e527ab",
+  "fold_setup_sha256": "bb0e3b87e1eac1661b2843fcaebcd1eef85e59a9493c6e6c1207949e0e618095",
+  "archived_settings_sha256": "5b2ca10db9578bdb27a45694367c359e1a014e60ee7fc82aa09cde015840aec6",
+  "archived_predictions_sha256": "ba4bba68b5bd56b4499d308c15bcd59c26155506d0134076bd4a863c3d95054c",
+  "archived_selection_sha256": "7ceff4c06a0c87198235513162b1bb4089da837b268ef4f56acc3e265868209c",
+  "replay_code_sha256": "5f87a5d450eefff550a17f81e74da447864c01aee02b3f41922bc93c8082e8bf"
+}

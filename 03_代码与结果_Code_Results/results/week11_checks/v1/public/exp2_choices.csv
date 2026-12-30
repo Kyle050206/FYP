@@ -1,0 +1,16 @@
+fold,version,penalty,terms_offered,terms_used,at_edge,outer_mae_rm
+1,occupation_x_industry,3.0,164,83,False,858.5016482766612
+1,occupation_x_education,0.3,30,22,True,875.6967659527218
+1,both,3.0,194,95,False,853.5382928354778
+2,occupation_x_industry,1.0,164,104,False,852.7727333002181
+2,occupation_x_education,1.0,30,19,False,870.2186991187427
+2,both,3.0,194,90,False,847.0152073871398
+3,occupation_x_industry,3.0,162,90,False,875.6121928791947
+3,occupation_x_education,3.0,30,15,False,885.0944605591988
+3,both,1.0,192,126,False,866.084976688411
+4,occupation_x_industry,3.0,164,75,False,831.7803586956654
+4,occupation_x_education,3.0,30,15,False,848.8267839643223
+4,both,3.0,194,88,False,827.0338322724574
+5,occupation_x_industry,3.0,164,76,False,839.6942501596743
+5,occupation_x_education,10.0,30,7,False,852.2376593281167
+5,both,3.0,194,96,False,830.4465828748441

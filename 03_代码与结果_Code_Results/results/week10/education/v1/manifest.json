@@ -1,0 +1,142 @@
+{
+  "plan": {
+    "scope": "Week 10 development comparison, 2022 survey, G8 as the target",
+    "primary": "F1-add",
+    "baseline": "F0",
+    "sensitivity": "F1-replace",
+    "inputs": [
+      "State",
+      "Strata",
+      "Sex",
+      "Age",
+      "Ethnic_Group",
+      "Marital_Status",
+      "Educational_Attainment",
+      "Occupation_Group",
+      "Industry_Section",
+      "Highest_Certificate_Obtained"
+    ],
+    "numeric": [
+      "Age"
+    ],
+    "ordinal": [
+      "Educational_Attainment"
+    ],
+    "categorical": [
+      "State",
+      "Strata",
+      "Sex",
+      "Ethnic_Group",
+      "Marital_Status",
+      "Occupation_Group",
+      "Industry_Section",
+      "Highest_Certificate_Obtained"
+    ],
+    "certificate_codes": {
+      "1": "UPSR or equivalent",
+      "2": "PT3/PMR/SRP or equivalent",
+      "3": "SPM or equivalent",
+      "4": "STPM or equivalent",
+      "5": "Certificate",
+      "6": "Diploma",
+      "7": "Degree",
+      "8": "No certificate",
+      "9": "Not applicable (no formal education)"
+    },
+    "certificate_source": "DOSM Record Layout SGU 2022r, page 2, variable 9. Codes 01-09 appear as 1-9 in the CSV.",
+    "prediction_assumption": "Highest certificate already obtained is supplied with the other survey characteristics at prediction time.",
+    "target": "G8_Total_salaries_and_wages",
+    "selection_metric": "equal-weight MAE in RM",
+    "fit": "CatBoost, absolute loss on ln(G8), exp back-transform, archived F0 settings per fold",
+    "final_model_selected": false,
+    "holdout_evaluated": false
+  },
+  "rows": 21940,
+  "fits": 15,
+  "fit_seed": 42,
+  "fold_settings": {
+    "1": {
+      "depth": 8,
+      "iterations": 1200,
+      "l2_leaf_reg": 0.6017151754328816,
+      "learning_rate": 0.034839182064567396
+    },
+    "2": {
+      "depth": 10,
+      "iterations": 900,
+      "l2_leaf_reg": 2.761785222544812,
+      "learning_rate": 0.02666545132763778
+    },
+    "3": {
+      "depth": 8,
+      "iterations": 1200,
+      "l2_leaf_reg": 0.6017151754328816,
+      "learning_rate": 0.034839182064567396
+    },
+    "4": {
+      "depth": 8,
+      "iterations": 900,
+      "l2_leaf_reg": 2.6834463202458125,
+      "learning_rate": 0.10617933530784308
+    },
+    "5": {
+      "depth": 10,
+      "iterations": 1200,
+      "l2_leaf_reg": 1.9380132456492092,
+      "learning_rate": 0.017684407319803166
+    }
+  },
+  "inputs_by_arm": {
+    "F0": [
+      "State",
+      "Strata",
+      "Sex",
+      "Age",
+      "Ethnic_Group",
+      "Marital_Status",
+      "Educational_Attainment",
+      "Occupation_Group",
+      "Industry_Section"
+    ],
+    "F1-add": [
+      "State",
+      "Strata",
+      "Sex",
+      "Age",
+      "Ethnic_Group",
+      "Marital_Status",
+      "Educational_Attainment",
+      "Occupation_Group",
+      "Industry_Section",
+      "Highest_Certificate_Obtained"
+    ],
+    "F1-replace": [
+      "State",
+      "Strata",
+      "Sex",
+      "Age",
+      "Ethnic_Group",
+      "Marital_Status",
+      "Highest_Certificate_Obtained",
+      "Occupation_Group",
+      "Industry_Section"
+    ]
+  },
+  "max_abs_f0_replay_error_rm": 0.0,
+  "versions": {
+    "catboost": "1.2.10",
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "scikit-learn": "1.9.1"
+  },
+  "hashes": {
+    "week10_certificate.py": "50d7dfdbeceb66ea3208e42340f35f3d0c015396e6dd4a8d39b31a19fcd3a0f2",
+    "week10_features.json": "4315768dd2e93d33ae55b1b69c5d5afdb30d10587461d5070379bc188949f7f5",
+    "week8_catboost_loss_experiment.py": "4dce27e740e2c0170d09ebc78b6e2edf25adc6d3c1d4eacb51826906aac5fb9d",
+    "fold_settings.csv": "d28d31ca211075a5f009292829c2732f4b87ea0112918c6f2f7bf2a39c2da0fb",
+    "outer_predictions.csv": "c7be5c1a5652fc5c04de951954f6463b9473cfa4602b0493ae5e08fb81c31e61",
+    "oof_predictions.csv": "23c7b2e66775b7539886acec03b5abd52de8cdacbba4a2b7db6df752fafe33a2"
+  },
+  "development_sha256": "17715dd51dbdf668cce1352df83ab6e029d42821d3d82bb8ad671dd5f6e527ab",
+  "certificate_sha256": "17026ecf619f4e66c7e2e82b9db542a8e2a1c06dc28ef448cd5cccf15f275914"
+}

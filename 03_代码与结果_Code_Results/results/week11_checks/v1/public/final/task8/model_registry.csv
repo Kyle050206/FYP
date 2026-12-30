@@ -1,0 +1,16 @@
+experiment,reference,fold,arm,draw,rounds,training_rows,validation_rows,original_validation_overlap,weight_normalizer,weight_mean
+survey_training,joint_primary,1,XGBoost_log_L1,103,3600,17552,4388,4388,362.89617923175007,1.0
+survey_training,joint_primary,2,XGBoost_log_L1,124,1900,17552,4388,4388,365.6193706162617,1.0
+survey_training,joint_primary,3,LightGBM_log_L1,120,5200,17552,4388,4388,362.93077782855215,1.0
+survey_training,joint_primary,4,XGBoost_log_L1,101,2100,17552,4388,4388,365.3163241428501,0.9999999999999998
+survey_training,joint_primary,5,XGBoost_log_L1,124,1900,17552,4388,4388,363.93363541757054,1.0000000000000002
+group_all_15,joint_primary,1,XGBoost_log_L1,103,3600,17552,4388,905,1.0,1.0
+group_all_15,joint_primary,2,XGBoost_log_L1,124,1900,17552,4388,923,1.0,1.0
+group_all_15,joint_primary,3,LightGBM_log_L1,120,5200,17552,4388,867,1.0,1.0
+group_all_15,joint_primary,4,XGBoost_log_L1,101,2100,17552,4388,819,1.0,1.0
+group_all_15,joint_primary,5,XGBoost_log_L1,124,1900,17552,4388,852,1.0,1.0
+group_all_15,XGBoost_log_L1,1,XGBoost_log_L1,103,3600,17552,4388,905,1.0,1.0
+group_all_15,XGBoost_log_L1,2,XGBoost_log_L1,124,1900,17552,4388,923,1.0,1.0
+group_all_15,XGBoost_log_L1,3,XGBoost_log_L1,101,2200,17552,4388,867,1.0,1.0
+group_all_15,XGBoost_log_L1,4,XGBoost_log_L1,101,2100,17552,4388,819,1.0,1.0
+group_all_15,XGBoost_log_L1,5,XGBoost_log_L1,124,1900,17552,4388,852,1.0,1.0

@@ -1,0 +1,25 @@
+{
+    "Status": "Passed",
+    "Completed Outer Folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "OOF Metrics": {
+        "Rows": 21940,
+        "MAE": 749.6598993044411,
+        "RMSE": 1579.511278553656,
+        "R2": 0.5946864133965208,
+        "Negative Predictions": 0
+    },
+    "Final Candidate Model": "CatBoost",
+    "Final Candidate Target": "ln(G8)",
+    "Duplicate Audit": {
+        "Extra Full-Row Duplicates": 224,
+        "Held-Out Rows Matching Training Rows": 70
+    },
+    "Test Set Used": false,
+    "Final Hyperparameters Selected": false
+}

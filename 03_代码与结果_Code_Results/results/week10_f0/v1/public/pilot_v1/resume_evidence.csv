@@ -1,0 +1,3 @@
+key,skipped_at_resume,score_hash_unchanged,score_mtime_unchanged,model_hash_unchanged,model_mtime_unchanged
+i1_LightGBM_raw_L1_d1,True,True,True,True,True
+i1_XGBoost_raw_L2_d1,True,True,True,True,True

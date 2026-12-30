@@ -1,0 +1,63 @@
+{
+  "python": "3.13.7",
+  "packages": {
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "catboost": "1.2.10",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "threadpoolctl": "3.7.0",
+    "matplotlib": "3.10.6",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  },
+  "development_rows": 21940,
+  "holdout_evaluated": false,
+  "inputs": [
+    "State",
+    "Strata",
+    "Sex",
+    "Age",
+    "Ethnic_Group",
+    "Marital_Status",
+    "Educational_Attainment",
+    "Occupation_Group",
+    "Industry_Section",
+    "Highest_Certificate_Obtained"
+  ],
+  "source_sha256": "6491d171489c9395dfb06e5aa58541348a4d738f5be64410d4fdf0b5b0fb3a7b",
+  "code_sha256": {
+    "week10_features.json": "4315768dd2e93d33ae55b1b69c5d5afdb30d10587461d5070379bc188949f7f5",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "archive.json": "1f7ce0556d06ca67bd16adf2bc517d9f4ecf4ab488564cd1dce31e4f930347df",
+    "comparison.py": "91a6189bd36507473c8a9936af03cbe9e28901d8e54ec4d6b0b44b2e40b9932f",
+    "data.py": "b83d68363a93f0ec6eee4fce84bac5ab2b62cc1c33d26c08834dbf83d89d3bfa",
+    "duplicates.py": "541fbde73b2db3a2ce1d8f4a69194f8ed05c53ef267aa9fb94c551f9a57da85f",
+    "figures.py": "37247a05d4a4a13a2fc16b4a46ac83929de0d898ae659a4eb5c778d3834e9b4c",
+    "linear.py": "74c2723bd1c838161f7361724c2ca52107c0b9b60d213c8399ab6b1227e2b056",
+    "ranking.py": "f20a2294402db412284e429c8c4109a807d94f8f4f070dd95bb86ab1d58a218c",
+    "verify.py": "7ee7e84b53e57f49fd268cd29eaff2fb1ee90b9115d82fa4978a542def0dce88"
+  },
+  "summary_sha256": {
+    "certificate_effect.csv": "fa3cc6fcc60dc9c4e547f3acec70d03bc63609d8fc57f56052e7ef939c4e41cb",
+    "certificate_ranking.png": "6dd0289f517827a24afdf8c40bb8080b2c2dc26ccf953b66f47460ef52b3dae7",
+    "duplicate_catboost.csv": "a26b22c5d2933e91d54fa1c7a23eecc043ba77660d9078d024a2d00113dd6de5",
+    "duplicate_definitions.csv": "3a8c3caed0e244271bb49ec8377e1315a41396f69c92fe0c8f672cc26a102c75",
+    "family_folds.csv": "c8f561702380170eab3b8cbdcac4b6ccd4110ea1bc7431a0dd0a7419e917d986",
+    "family_scores.csv": "26ec0a8dc8ef055730472a31dabee3cf8f8ded6902aae37581d7f3f331ba9a93",
+    "linear_benchmarks.png": "f093af1996b90cc003ff08e40dd3603e7144be48020c55cf61e64f9adfedbab2",
+    "linear_diagnostics.csv": "a072a31191ea13f2c89179b6ba510a9b9f0f66f50425c2ea2b930752c73066fd",
+    "linear_folds.csv": "5c9039f97e124543754e4574f67d1b5a7a68a9ab23826b45f75295e617e470d1",
+    "linear_scores.csv": "c98557f390c46aadaa7ccc89b27fc9b4a319982a9a68f418d400a5a9580a322d",
+    "log_absolute_by_decile.png": "7c263990e59ec0b2c07f96634003c21056e6dce8b9cf639971061720279095bb",
+    "matched_by_decile.csv": "edfb4c1dc2c422e7b714f2ccd2d12cac86d06077489091c773123ecec197692a",
+    "matched_log_absolute.csv": "5da784567e8f1e5c57ef790f1cb1aabb5747a7d520fc2db6e2dfb945799c641d",
+    "negative_predictions.csv": "3fb7c88e4f8558e783900e8ba1b16588174cde1d815a5475c15196a3759181f8",
+    "repeat_sizes.csv": "a1b6a40cb215fc9e625bc496f8c22691c59a45a64cdfbfa408a94496be75de2b",
+    "source_check.csv": "5455be62411ef9a9e76c1b0d82cbdb4abe6531d81ed9cfafed70f5ea3c85cc6b",
+    "split_checks.csv": "864b1ecdf099d87299acedf2e2ea0737976c913a23e1b1ccb7095afec945580d"
+  }
+}

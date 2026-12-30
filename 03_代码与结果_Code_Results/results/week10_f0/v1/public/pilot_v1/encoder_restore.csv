@@ -1,0 +1,10 @@
+inner,family,dense_columns,encoder_restored,validation_rows,source_columns
+1,CatBoost,9,True,5851,9
+1,XGBoost,59,True,5851,9
+1,LightGBM,59,True,5851,9
+2,CatBoost,9,True,5851,9
+2,XGBoost,59,True,5851,9
+2,LightGBM,59,True,5851,9
+3,CatBoost,9,True,5850,9
+3,XGBoost,59,True,5850,9
+3,LightGBM,59,True,5850,9

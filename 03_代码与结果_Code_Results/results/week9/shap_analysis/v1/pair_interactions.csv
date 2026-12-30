@@ -1,0 +1,37 @@
+cohort,target,output_unit,rows,feature_a,feature_b,pair,mean_abs_interaction,mean_signed_interaction,relative_to_total_abs_feature_shap_pct
+All,Original G8,RM,600,Occupation_Group,Educational_Attainment,Occupation_Group × Educational_Attainment,358.78416171765025,341.4380412399646,13.688825299642904
+All,Original G8,RM,600,Industry_Section,Occupation_Group,Industry_Section × Occupation_Group,179.31266354400353,128.9674851789791,6.841382611530031
+All,Original G8,RM,600,Industry_Section,Educational_Attainment,Industry_Section × Educational_Attainment,159.3129211837074,143.0163527561229,6.078325017523386
+All,Original G8,RM,600,Industry_Section,Age,Industry_Section × Age,154.9839500561483,54.5098957441126,5.913160175216358
+All,Original G8,RM,600,Occupation_Group,Age,Occupation_Group × Age,140.85729767260753,51.938723129780385,5.374180763133909
+All,Original G8,RM,600,Educational_Attainment,Age,Educational_Attainment × Age,76.26314779041499,17.94292303822837,2.9096961858795494
+All,ln(G8),RM,600,Occupation_Group,Educational_Attainment,Occupation_Group × Educational_Attainment,397.8096775834082,380.61105276539126,15.34505481963448
+All,ln(G8),RM,600,Industry_Section,Educational_Attainment,Industry_Section × Educational_Attainment,183.76944273381233,164.94307999984673,7.088696760859404
+All,ln(G8),RM,600,Industry_Section,Occupation_Group,Industry_Section × Occupation_Group,182.13269284589373,138.55149424306785,7.025560999787137
+All,ln(G8),RM,600,Industry_Section,Age,Industry_Section × Age,151.3325710228004,58.99793625401416,5.8374814118347
+All,ln(G8),RM,600,Occupation_Group,Age,Occupation_Group × Age,142.3889970364827,61.94307263252221,5.49249324076456
+All,ln(G8),RM,600,Educational_Attainment,Age,Educational_Attainment × Age,82.25776254193643,27.778181573740074,3.172999418250291
+All,ln(G8),log points,600,Occupation_Group,Educational_Attainment,Occupation_Group × Educational_Attainment,0.08976638777801757,0.08458948288869084,9.707542181640493
+All,ln(G8),log points,600,Industry_Section,Occupation_Group,Industry_Section × Occupation_Group,0.04335008624789746,-0.0036271312852921896,4.687977329218891
+All,ln(G8),log points,600,Industry_Section,Age,Industry_Section × Age,0.03184151695049458,0.007555036666334762,3.4434143622747126
+All,ln(G8),log points,600,Industry_Section,Educational_Attainment,Industry_Section × Educational_Attainment,0.031081098139491635,0.024826198661813043,3.3611809354181212
+All,ln(G8),log points,600,Occupation_Group,Age,Occupation_Group × Age,0.02967631307121358,0.009753070224686487,3.209264269904402
+All,ln(G8),log points,600,Educational_Attainment,Age,Educational_Attainment × Age,0.011372530075734888,0.0029203330630236117,1.229851374828371
+D10,Original G8,RM,60,Occupation_Group,Educational_Attainment,Occupation_Group × Educational_Attainment,800.7947288331566,795.4512417542288,17.37268666450184
+D10,Original G8,RM,60,Industry_Section,Educational_Attainment,Industry_Section × Educational_Attainment,350.0574803325259,333.6982941335793,7.594254434270932
+D10,Original G8,RM,60,Industry_Section,Occupation_Group,Industry_Section × Occupation_Group,309.72531745197614,239.16416498023167,6.719276112115383
+D10,Original G8,RM,60,Occupation_Group,Age,Occupation_Group × Age,295.8259045319796,192.18208285586286,6.417737981574143
+D10,Original G8,RM,60,Industry_Section,Age,Industry_Section × Age,255.91423378572398,186.52576000163208,5.5518819448569925
+D10,Original G8,RM,60,Educational_Attainment,Age,Educational_Attainment × Age,145.87012035587,96.86770720096118,3.164551168247869
+D10,ln(G8),RM,60,Occupation_Group,Educational_Attainment,Occupation_Group × Educational_Attainment,920.8743052402257,915.3066764961283,20.08856716517662
+D10,ln(G8),RM,60,Industry_Section,Educational_Attainment,Industry_Section × Educational_Attainment,419.60739718367665,395.46638501269024,9.153596026474322
+D10,ln(G8),RM,60,Industry_Section,Occupation_Group,Industry_Section × Occupation_Group,328.3771044325587,252.46505892282448,7.1634374858345415
+D10,ln(G8),RM,60,Occupation_Group,Age,Occupation_Group × Age,302.6671820733826,193.1758230754799,6.602584067311746
+D10,ln(G8),RM,60,Industry_Section,Age,Industry_Section × Age,254.16855144416266,189.5344048303386,5.544602545544753
+D10,ln(G8),RM,60,Educational_Attainment,Age,Educational_Attainment × Age,168.46444446820453,119.26540651799198,3.6749959124561142
+D10,ln(G8),log points,60,Occupation_Group,Educational_Attainment,Occupation_Group × Educational_Attainment,0.1849566240111416,0.18361114515537078,14.704468509404466
+D10,ln(G8),log points,60,Industry_Section,Occupation_Group,Industry_Section × Occupation_Group,0.0609753982067028,-0.02867445024361908,4.847681598712831
+D10,ln(G8),log points,60,Industry_Section,Educational_Attainment,Industry_Section × Educational_Attainment,0.06009155977342948,0.05415627440274517,4.777414451056167
+D10,ln(G8),log points,60,Occupation_Group,Age,Occupation_Group × Age,0.04743174539571775,0.02990428127364364,3.7709306722391713
+D10,ln(G8),log points,60,Industry_Section,Age,Industry_Section × Age,0.04168184965620037,0.03136040217200504,3.3138010004248817
+D10,ln(G8),log points,60,Educational_Attainment,Age,Educational_Attainment × Age,0.01911957774090065,0.014133740314671432,1.5200495267866068

@@ -1,0 +1,31 @@
+{
+    "Experiment ID": "extended_nested_cv_v1",
+    "Data SHA256": "d3ac067eb3d19d4ba22e5b1a439b069f72a1c197afe4e76a8fb8d9324c457bdb",
+    "Train Index SHA256": "22b7b278ea4f8e1684f849ef39928422e0c5783182f838aad1f700b695a5362b",
+    "Training Rows": 21940,
+    "Model": "CatBoost",
+    "Target": "ln(G8)",
+    "Search Method": "RandomizedSearchCV",
+    "Search Budget": 24,
+    "Inner Folds": 3,
+    "Inner Seed": 2027,
+    "Search Seed": 42,
+    "Primary Metric": "MAE",
+    "Best Params": {
+        "regressor__model__depth": 8,
+        "regressor__model__iterations": 1200,
+        "regressor__model__l2_leaf_reg": 0.6017151754328816,
+        "regressor__model__learning_rate": 0.034839182064567396
+    },
+    "Best Inner Train MAE": 653.6286024412956,
+    "Best Inner CV MAE": 750.4082187322083,
+    "Best Inner CV MAE SD": 11.372318218476835,
+    "Best Inner CV RMSE": 1558.1544595160078,
+    "Best Inner CV RMSE SD": 174.95159570844814,
+    "Best Inner CV R2": 0.6052456043682707,
+    "Best Inner CV R2 SD": 0.036199172162067784,
+    "Search Seconds": 674.6035388750024,
+    "Model Refit On All Training Rows": true,
+    "Test Set Used": false,
+    "Completed UTC": "2026-11-10T04:44:07.182520+00:00"
+}

@@ -1,0 +1,10 @@
+input,levels,missing,kind
+State,16,0,nominal
+Strata,2,0,nominal
+Sex,2,0,nominal
+Age,50,0,numeric
+Ethnic_Group,4,0,nominal
+Marital_Status,4,0,nominal
+Educational_Attainment,4,0,ordinal
+Occupation_Group,10,0,nominal
+Industry_Section,19,0,nominal

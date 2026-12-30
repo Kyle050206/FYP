@@ -1,0 +1,16 @@
+Fold,Method,Baseline,Change in overall MAE,Change in D10 MAE
+1,Conditional smearing,C Duan smearing,0.7204878808690821,-19.986990557485875
+2,Conditional smearing,C Duan smearing,2.5745692181126056,-35.303746054041774
+3,Conditional smearing,C Duan smearing,2.4896663613945385,-19.05228738665564
+4,Conditional smearing,C Duan smearing,0.9095330905996571,-20.99361266165999
+5,Conditional smearing,C Duan smearing,-0.2528465106601489,-30.959122387110924
+1,Tail-weighted raw RMSE,A Original G8,27.615978761328964,-136.08855908793683
+2,Tail-weighted raw RMSE,A Original G8,24.9805462296675,-191.67586988037746
+3,Tail-weighted raw RMSE,A Original G8,34.45848365954453,-114.78976832547771
+4,Tail-weighted raw RMSE,A Original G8,30.93008565476839,-143.96540492967173
+5,Tail-weighted raw RMSE,A Original G8,28.994534023420346,-173.8071316937447
+1,Log model with detailed codes,B Direct exp,2.6135847497167086,8.66783956430169
+2,Log model with detailed codes,B Direct exp,10.271405448836779,13.577652529542457
+3,Log model with detailed codes,B Direct exp,8.802438910764959,74.93975158615001
+4,Log model with detailed codes,B Direct exp,9.86255677710423,15.969571692111497
+5,Log model with detailed codes,B Direct exp,5.2146458845056785,6.068336748348468

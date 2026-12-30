@@ -1,0 +1,11 @@
+Model,Target,CV MAE,Best Params
+CatBoost,ln(G8),755.2582892994997,"{'regressor__model__learning_rate': 0.05, 'regressor__model__l2_leaf_reg': 10, 'regressor__model__iterations': 600, 'regressor__model__depth': 8}"
+XGBoost,ln(G8),760.9304683366776,"{'regressor__model__subsample': 0.8, 'regressor__model__n_estimators': 200, 'regressor__model__max_depth': 7, 'regressor__model__learning_rate': 0.05, 'regressor__model__colsample_bytree': 0.8}"
+LightGBM,ln(G8),762.0044705240294,"{'regressor__model__num_leaves': 31, 'regressor__model__n_estimators': 500, 'regressor__model__min_child_samples': 40, 'regressor__model__max_depth': 10, 'regressor__model__learning_rate': 0.05}"
+Random Forest,ln(G8),781.0742192892685,"{'regressor__model__n_estimators': 300, 'regressor__model__min_samples_leaf': 1, 'regressor__model__max_features': 0.7, 'regressor__model__max_depth': 20}"
+XGBoost,Original G8,795.1529851976358,"{'model__subsample': 0.8, 'model__n_estimators': 200, 'model__max_depth': 7, 'model__learning_rate': 0.05, 'model__colsample_bytree': 0.8}"
+CatBoost,Original G8,797.7097206591653,"{'model__learning_rate': 0.05, 'model__l2_leaf_reg': 10, 'model__iterations': 600, 'model__depth': 8}"
+LightGBM,Original G8,803.8718881501692,"{'model__num_leaves': 63, 'model__n_estimators': 200, 'model__min_child_samples': 20, 'model__max_depth': 10, 'model__learning_rate': 0.03}"
+Random Forest,Original G8,812.0771266397579,"{'model__n_estimators': 300, 'model__min_samples_leaf': 1, 'model__max_features': 0.7, 'model__max_depth': 20}"
+Decision Tree,ln(G8),847.346767857534,"{'regressor__model__min_samples_leaf': 20, 'regressor__model__max_depth': None}"
+Decision Tree,Original G8,874.3876810726107,"{'model__min_samples_leaf': 20, 'model__max_depth': None}"

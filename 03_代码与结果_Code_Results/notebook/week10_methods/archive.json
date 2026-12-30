@@ -1,0 +1,460 @@
+{
+  "rows": 27425,
+  "development_rows": 21940,
+  "split_seed": 42,
+  "outer_seed": 2026,
+  "inner_seed": 2027,
+  "fit_seed": 42,
+  "folds": {
+    "1": {
+      "week6": {
+        "CatBoost": {
+          "ln(G8)": {
+            "depth": 8,
+            "iterations": 1200,
+            "l2_leaf_reg": 0.6017151754328816,
+            "learning_rate": 0.034839182064567396
+          },
+          "Original G8": {
+            "depth": 8,
+            "iterations": 1200,
+            "l2_leaf_reg": 0.6017151754328816,
+            "learning_rate": 0.034839182064567396
+          }
+        },
+        "XGBoost": {
+          "ln(G8)": {
+            "colsample_bytree": 1.0,
+            "learning_rate": 0.018864265602470544,
+            "max_depth": 7,
+            "min_child_weight": 1,
+            "n_estimators": 600,
+            "subsample": 0.7
+          },
+          "Original G8": {
+            "colsample_bytree": 0.85,
+            "learning_rate": 0.02025055137306238,
+            "max_depth": 7,
+            "min_child_weight": 1,
+            "n_estimators": 600,
+            "subsample": 0.7
+          }
+        },
+        "LightGBM": {
+          "ln(G8)": {
+            "learning_rate": 0.03231326202337543,
+            "max_depth": -1,
+            "min_child_samples": 10,
+            "n_estimators": 300,
+            "num_leaves": 63
+          },
+          "Original G8": {
+            "learning_rate": 0.02350259805878553,
+            "max_depth": -1,
+            "min_child_samples": 30,
+            "n_estimators": 600,
+            "num_leaves": 31
+          }
+        },
+        "Random Forest": {
+          "ln(G8)": {
+            "max_depth": null,
+            "max_features": 0.5,
+            "min_samples_leaf": 3,
+            "n_estimators": 700
+          },
+          "Original G8": {
+            "max_depth": null,
+            "max_features": 0.5,
+            "min_samples_leaf": 3,
+            "n_estimators": 400
+          }
+        },
+        "Decision Tree": {
+          "ln(G8)": {
+            "max_depth": 16,
+            "min_samples_leaf": 10
+          },
+          "Original G8": {
+            "max_depth": null,
+            "min_samples_leaf": 20
+          }
+        }
+      },
+      "week9_log_absolute": {
+        "depth": 8,
+        "iterations": 1200,
+        "l2_leaf_reg": 0.6017151754328816,
+        "learning_rate": 0.034839182064567396
+      },
+      "train_sha256": "86f374a998699f57d0d9dca0615217c61a8265a0eafe3401c78e1f1519028298",
+      "validation_sha256": "5ccd13fb9566d960e6c5890701b61bba2c2957abf313be88953cc98ff6576782"
+    },
+    "2": {
+      "week6": {
+        "CatBoost": {
+          "ln(G8)": {
+            "depth": 10,
+            "iterations": 300,
+            "l2_leaf_reg": 1.6474773941090533,
+            "learning_rate": 0.07317930514408802
+          },
+          "Original G8": {
+            "depth": 10,
+            "iterations": 600,
+            "l2_leaf_reg": 1.1927270244911246,
+            "learning_rate": 0.024023330048113578
+          }
+        },
+        "XGBoost": {
+          "ln(G8)": {
+            "colsample_bytree": 0.85,
+            "learning_rate": 0.02025055137306238,
+            "max_depth": 7,
+            "min_child_weight": 1,
+            "n_estimators": 600,
+            "subsample": 0.7
+          },
+          "Original G8": {
+            "colsample_bytree": 0.85,
+            "learning_rate": 0.02025055137306238,
+            "max_depth": 7,
+            "min_child_weight": 1,
+            "n_estimators": 600,
+            "subsample": 0.7
+          }
+        },
+        "LightGBM": {
+          "ln(G8)": {
+            "learning_rate": 0.03231326202337543,
+            "max_depth": -1,
+            "min_child_samples": 10,
+            "n_estimators": 300,
+            "num_leaves": 63
+          },
+          "Original G8": {
+            "learning_rate": 0.018171340066160082,
+            "max_depth": 12,
+            "min_child_samples": 30,
+            "n_estimators": 300,
+            "num_leaves": 63
+          }
+        },
+        "Random Forest": {
+          "ln(G8)": {
+            "max_depth": null,
+            "max_features": 0.5,
+            "min_samples_leaf": 3,
+            "n_estimators": 700
+          },
+          "Original G8": {
+            "max_depth": null,
+            "max_features": 0.5,
+            "min_samples_leaf": 3,
+            "n_estimators": 700
+          }
+        },
+        "Decision Tree": {
+          "ln(G8)": {
+            "max_depth": 24,
+            "min_samples_leaf": 20
+          },
+          "Original G8": {
+            "max_depth": 24,
+            "min_samples_leaf": 20
+          }
+        }
+      },
+      "week9_log_absolute": {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      },
+      "train_sha256": "613e1a5327699746cef79f1aff3f96dcfea5deeaa9df165da39da05e282d2faa",
+      "validation_sha256": "0990534350905e7fd3450504403ab868c8df81a343bf63fced8eaa93045c28eb"
+    },
+    "3": {
+      "week6": {
+        "CatBoost": {
+          "ln(G8)": {
+            "depth": 8,
+            "iterations": 1200,
+            "l2_leaf_reg": 0.6017151754328816,
+            "learning_rate": 0.034839182064567396
+          },
+          "Original G8": {
+            "depth": 10,
+            "iterations": 600,
+            "l2_leaf_reg": 1.1927270244911246,
+            "learning_rate": 0.024023330048113578
+          }
+        },
+        "LightGBM": {
+          "ln(G8)": {
+            "learning_rate": 0.03231326202337543,
+            "max_depth": -1,
+            "min_child_samples": 10,
+            "n_estimators": 300,
+            "num_leaves": 63
+          },
+          "Original G8": {
+            "learning_rate": 0.05769470030472671,
+            "max_depth": 8,
+            "min_child_samples": 30,
+            "n_estimators": 300,
+            "num_leaves": 63
+          }
+        },
+        "XGBoost": {
+          "ln(G8)": {
+            "colsample_bytree": 0.85,
+            "learning_rate": 0.02025055137306238,
+            "max_depth": 7,
+            "min_child_weight": 1,
+            "n_estimators": 600,
+            "subsample": 0.7
+          },
+          "Original G8": {
+            "colsample_bytree": 0.85,
+            "learning_rate": 0.02025055137306238,
+            "max_depth": 7,
+            "min_child_weight": 1,
+            "n_estimators": 600,
+            "subsample": 0.7
+          }
+        },
+        "Random Forest": {
+          "ln(G8)": {
+            "max_depth": null,
+            "max_features": 0.5,
+            "min_samples_leaf": 3,
+            "n_estimators": 700
+          },
+          "Original G8": {
+            "max_depth": null,
+            "max_features": 0.5,
+            "min_samples_leaf": 3,
+            "n_estimators": 700
+          }
+        },
+        "Decision Tree": {
+          "ln(G8)": {
+            "max_depth": null,
+            "min_samples_leaf": 20
+          },
+          "Original G8": {
+            "max_depth": 24,
+            "min_samples_leaf": 20
+          }
+        }
+      },
+      "week9_log_absolute": {
+        "depth": 8,
+        "iterations": 1200,
+        "l2_leaf_reg": 0.6017151754328816,
+        "learning_rate": 0.034839182064567396
+      },
+      "train_sha256": "f484f1916f31fc39c7ec07d75b11df2ec01fdb0c0db729524d721b279f4ff00c",
+      "validation_sha256": "877384be79c200622a187df747bbccf41004b07180e99dce130fe8aae43d106f"
+    },
+    "4": {
+      "week6": {
+        "CatBoost": {
+          "ln(G8)": {
+            "depth": 8,
+            "iterations": 1200,
+            "l2_leaf_reg": 0.6017151754328816,
+            "learning_rate": 0.034839182064567396
+          },
+          "Original G8": {
+            "depth": 8,
+            "iterations": 1200,
+            "l2_leaf_reg": 0.6017151754328816,
+            "learning_rate": 0.034839182064567396
+          }
+        },
+        "XGBoost": {
+          "ln(G8)": {
+            "colsample_bytree": 0.85,
+            "learning_rate": 0.02025055137306238,
+            "max_depth": 7,
+            "min_child_weight": 1,
+            "n_estimators": 600,
+            "subsample": 0.7
+          },
+          "Original G8": {
+            "colsample_bytree": 0.85,
+            "learning_rate": 0.02025055137306238,
+            "max_depth": 7,
+            "min_child_weight": 1,
+            "n_estimators": 600,
+            "subsample": 0.7
+          }
+        },
+        "LightGBM": {
+          "ln(G8)": {
+            "learning_rate": 0.03231326202337543,
+            "max_depth": -1,
+            "min_child_samples": 10,
+            "n_estimators": 300,
+            "num_leaves": 63
+          },
+          "Original G8": {
+            "learning_rate": 0.02350259805878553,
+            "max_depth": -1,
+            "min_child_samples": 30,
+            "n_estimators": 600,
+            "num_leaves": 31
+          }
+        },
+        "Random Forest": {
+          "ln(G8)": {
+            "max_depth": null,
+            "max_features": 0.5,
+            "min_samples_leaf": 3,
+            "n_estimators": 400
+          },
+          "Original G8": {
+            "max_depth": null,
+            "max_features": 0.5,
+            "min_samples_leaf": 3,
+            "n_estimators": 400
+          }
+        },
+        "Decision Tree": {
+          "ln(G8)": {
+            "max_depth": 24,
+            "min_samples_leaf": 20
+          },
+          "Original G8": {
+            "max_depth": null,
+            "min_samples_leaf": 20
+          }
+        }
+      },
+      "week9_log_absolute": {
+        "depth": 8,
+        "iterations": 900,
+        "l2_leaf_reg": 2.6834463202458125,
+        "learning_rate": 0.10617933530784308
+      },
+      "train_sha256": "0e41cbdb0d907bc1f8017ca9a6510da2c5923cfc17c0e143301c11e716530f21",
+      "validation_sha256": "2f8b2cb3bb6a3cfb4f1b7d70bacd6027a5366ff0b4b8a9cc2a3078bdfcaf8813"
+    },
+    "5": {
+      "week6": {
+        "CatBoost": {
+          "ln(G8)": {
+            "depth": 8,
+            "iterations": 1200,
+            "l2_leaf_reg": 0.6017151754328816,
+            "learning_rate": 0.034839182064567396
+          },
+          "Original G8": {
+            "depth": 10,
+            "iterations": 600,
+            "l2_leaf_reg": 1.1927270244911246,
+            "learning_rate": 0.024023330048113578
+          }
+        },
+        "XGBoost": {
+          "ln(G8)": {
+            "colsample_bytree": 0.85,
+            "learning_rate": 0.02025055137306238,
+            "max_depth": 7,
+            "min_child_weight": 1,
+            "n_estimators": 600,
+            "subsample": 0.7
+          },
+          "Original G8": {
+            "colsample_bytree": 1.0,
+            "learning_rate": 0.018864265602470544,
+            "max_depth": 7,
+            "min_child_weight": 1,
+            "n_estimators": 600,
+            "subsample": 0.7
+          }
+        },
+        "LightGBM": {
+          "ln(G8)": {
+            "learning_rate": 0.03231326202337543,
+            "max_depth": -1,
+            "min_child_samples": 10,
+            "n_estimators": 300,
+            "num_leaves": 63
+          },
+          "Original G8": {
+            "learning_rate": 0.018171340066160082,
+            "max_depth": 12,
+            "min_child_samples": 30,
+            "n_estimators": 300,
+            "num_leaves": 63
+          }
+        },
+        "Random Forest": {
+          "ln(G8)": {
+            "max_depth": null,
+            "max_features": 0.5,
+            "min_samples_leaf": 3,
+            "n_estimators": 700
+          },
+          "Original G8": {
+            "max_depth": null,
+            "max_features": 0.5,
+            "min_samples_leaf": 3,
+            "n_estimators": 400
+          }
+        },
+        "Decision Tree": {
+          "ln(G8)": {
+            "max_depth": 24,
+            "min_samples_leaf": 20
+          },
+          "Original G8": {
+            "max_depth": 24,
+            "min_samples_leaf": 20
+          }
+        }
+      },
+      "week9_log_absolute": {
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.9380132456492092,
+        "learning_rate": 0.017684407319803166
+      },
+      "train_sha256": "e1d03b88a294e1ef59931589bf47717e0bbb52c0156ab88741799c871259f0d5",
+      "validation_sha256": "19bf087cc70722b107c617eae2bc173df848898b5563d0f1ce8a33b104bcb9c4"
+    }
+  },
+  "fixed_log_absolute": {
+    "depth": 8,
+    "iterations": 1200,
+    "l2_leaf_reg": 0.6017151754328816,
+    "learning_rate": 0.034839182064567396
+  },
+  "decile_sha256": "9c66d649a13575d5f404ee6170f436639a6d206775a03736590fe8c1c6bdbe2a",
+  "week6_scores": {
+    "CatBoost": {
+      "Original G8": 785.4515114431282,
+      "ln(G8)": 749.6598993044411
+    },
+    "Decision Tree": {
+      "Original G8": 872.3758658261571,
+      "ln(G8)": 840.2555758463377
+    },
+    "LightGBM": {
+      "Original G8": 804.341126025448,
+      "ln(G8)": 754.2465031360583
+    },
+    "Random Forest": {
+      "Original G8": 794.4756300928501,
+      "ln(G8)": 767.8544911577778
+    },
+    "XGBoost": {
+      "Original G8": 788.6788445301133,
+      "ln(G8)": 752.4078308062888
+    }
+  },
+  "development_text_sha256": "6491d171489c9395dfb06e5aa58541348a4d738f5be64410d4fdf0b5b0fb3a7b"
+}

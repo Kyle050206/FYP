@@ -1,0 +1,289 @@
+reference_set,feature,level,n,mean_rm
+0,State,Johor,74,120.86231203135486
+0,State,Kedah,40,-353.91346587194545
+0,State,Kelantan,27,-162.57238339603887
+0,State,Kuala Lumpur,23,348.98018814223605
+0,State,Melaka,30,118.76747597671653
+0,State,Negeri Sembilan,36,-31.86932987409419
+0,State,Pahang,37,-43.45347446565577
+0,State,Perak,40,-188.21357227310392
+0,State,Pulau Pinang,35,54.3436791055174
+0,State,Sabah,56,-93.9552516464838
+0,State,Sarawak,70,76.41202000319427
+0,State,Selangor,64,550.620863284555
+0,State,Terengganu,33,-130.34172629438487
+0,Strata,Rural,145,-232.20819392651455
+0,Strata,Urban,455,82.61021740278044
+0,Sex,Female,248,-233.3737756849133
+0,Sex,Male,352,173.70692031927544
+0,Age,25–34,168,-297.89629538289626
+0,Age,35–44,170,197.5984403314913
+0,Age,45–54,113,317.8584015710205
+0,Age,55+,63,236.7019663707805
+0,Age,≤24,86,-628.016481924838
+0,Ethnic_Group,Bumiputera,456,-96.33276848686681
+0,Ethnic_Group,Chinese,99,255.1314406594335
+0,Ethnic_Group,Indian,42,-55.45584423928639
+0,Marital_Status,1,202,-105.65108174183068
+0,Marital_Status,2,366,64.2281158567227
+0,Educational_Attainment,2,32,-329.8603292534445
+0,Educational_Attainment,3,337,-321.0797503489855
+0,Educational_Attainment,4,228,546.7677045926048
+0,Occupation_Group,Clerical Support Workers,81,-485.97555770998383
+0,Occupation_Group,Craft and Related Trades Workers,35,-419.0173564755788
+0,Occupation_Group,Elementary Occupations,68,-512.2105796861304
+0,Occupation_Group,Plant and Machine Operators,83,-419.7384184183804
+0,Occupation_Group,Professionals,103,1233.4364809516696
+0,Occupation_Group,Service and Sales Workers,126,-321.6886890083929
+0,Occupation_Group,Technicians and Associate Professionals,84,221.93153429057742
+0,Industry_Section,Accommodation and food services,44,-566.09776106045
+0,Industry_Section,Administrative and support services,32,-398.18249520914117
+0,Industry_Section,"Agriculture, forestry and fishing",36,-528.5556655045889
+0,Industry_Section,Construction,28,-529.0504859654285
+0,Industry_Section,Education,69,1035.982899028513
+0,Industry_Section,Finance and insurance,25,-74.36164117268314
+0,Industry_Section,Health and social work,35,915.7067471290826
+0,Industry_Section,Manufacturing,107,-250.2701745644379
+0,Industry_Section,Public administration and defence,62,1180.089803330405
+0,Industry_Section,Transportation and storage,33,-312.08679155937796
+0,Industry_Section,"Wholesale and retail trade, vehicle repair",83,-476.1087249650963
+1,State,Johor,74,63.35629425159688
+1,State,Kedah,40,-366.4937578337227
+1,State,Kelantan,27,-204.02717874485512
+1,State,Kuala Lumpur,23,296.088530539633
+1,State,Melaka,30,94.26151836319369
+1,State,Negeri Sembilan,36,-63.786760394026956
+1,State,Pahang,37,-67.8590503018243
+1,State,Perak,40,-218.65982745839528
+1,State,Pulau Pinang,35,42.66903154890514
+1,State,Sabah,56,-123.21520113897766
+1,State,Sarawak,70,72.63890435986445
+1,State,Selangor,64,469.123363385042
+1,State,Terengganu,33,-161.45316427600093
+1,Strata,Rural,145,-224.64723302440706
+1,Strata,Urban,455,101.86562998484126
+1,Sex,Female,248,-206.77392030896684
+1,Sex,Male,352,175.29159900474303
+1,Age,25–34,168,-261.6502474005317
+1,Age,35–44,170,257.0550841395831
+1,Age,45–54,113,373.13277938350024
+1,Age,55+,63,327.8143028386403
+1,Age,≤24,86,-615.1090005656696
+1,Ethnic_Group,Bumiputera,456,-68.37262885136923
+1,Ethnic_Group,Chinese,99,276.2530588909534
+1,Ethnic_Group,Indian,42,-19.218790972468337
+1,Marital_Status,1,202,-104.46232013861675
+1,Marital_Status,2,366,62.471403883335825
+1,Educational_Attainment,2,32,-336.75261319030324
+1,Educational_Attainment,3,337,-377.2601199833484
+1,Educational_Attainment,4,228,478.80438167306255
+1,Occupation_Group,Clerical Support Workers,81,-480.6176968353616
+1,Occupation_Group,Craft and Related Trades Workers,35,-439.1914428313653
+1,Occupation_Group,Elementary Occupations,68,-493.31579959196847
+1,Occupation_Group,Plant and Machine Operators,83,-391.4403007473012
+1,Occupation_Group,Professionals,103,1259.455898837277
+1,Occupation_Group,Service and Sales Workers,126,-327.07921878738716
+1,Occupation_Group,Technicians and Associate Professionals,84,196.68383645522687
+1,Industry_Section,Accommodation and food services,44,-754.7149537821446
+1,Industry_Section,Administrative and support services,32,-604.8090871375421
+1,Industry_Section,"Agriculture, forestry and fishing",36,-691.0133421945534
+1,Industry_Section,Construction,28,-737.867665353721
+1,Industry_Section,Education,69,901.1447526257729
+1,Industry_Section,Finance and insurance,25,-223.1037932274795
+1,Industry_Section,Health and social work,35,735.1725703616601
+1,Industry_Section,Manufacturing,107,-377.8040872708285
+1,Industry_Section,Public administration and defence,62,1079.651890100462
+1,Industry_Section,Transportation and storage,33,-411.48697305680724
+1,Industry_Section,"Wholesale and retail trade, vehicle repair",83,-638.3890155479077
+2,State,Johor,74,97.21395514539086
+2,State,Kedah,40,-340.2113791170768
+2,State,Kelantan,27,-181.55635227893708
+2,State,Kuala Lumpur,23,368.33106794930467
+2,State,Melaka,30,112.52158027877049
+2,State,Negeri Sembilan,36,-45.87462528290443
+2,State,Pahang,37,-56.06642552791286
+2,State,Perak,40,-178.71311011719501
+2,State,Pulau Pinang,35,64.44334898553721
+2,State,Sabah,56,-107.33341981391858
+2,State,Sarawak,70,58.263143018238594
+2,State,Selangor,64,530.9240273637599
+2,State,Terengganu,33,-141.6691825548584
+2,Strata,Rural,145,-241.40067039074353
+2,Strata,Urban,455,92.14893465253225
+2,Sex,Female,248,-273.21294395614854
+2,Sex,Male,352,163.02719490639515
+2,Age,25–34,168,-251.34711917654937
+2,Age,35–44,170,244.51034168188173
+2,Age,45–54,113,365.72911964198966
+2,Age,55+,63,259.76289542215846
+2,Age,≤24,86,-591.2477765869376
+2,Ethnic_Group,Bumiputera,456,-42.617217124682284
+2,Ethnic_Group,Chinese,99,319.42957131266763
+2,Ethnic_Group,Indian,42,-23.07284839688525
+2,Marital_Status,1,202,-113.16352393480983
+2,Marital_Status,2,366,43.837365461204094
+2,Educational_Attainment,2,32,-261.75151452513944
+2,Educational_Attainment,3,337,-337.746986355694
+2,Educational_Attainment,4,228,426.24919245457534
+2,Occupation_Group,Clerical Support Workers,81,-436.4738158603515
+2,Occupation_Group,Craft and Related Trades Workers,35,-430.70370616493005
+2,Occupation_Group,Elementary Occupations,68,-480.9106433747856
+2,Occupation_Group,Plant and Machine Operators,83,-389.5316003159897
+2,Occupation_Group,Professionals,103,1251.246522475471
+2,Occupation_Group,Service and Sales Workers,126,-286.5626103561889
+2,Occupation_Group,Technicians and Associate Professionals,84,220.67969673398744
+2,Industry_Section,Accommodation and food services,44,-603.1683295127876
+2,Industry_Section,Administrative and support services,32,-428.4108596404259
+2,Industry_Section,"Agriculture, forestry and fishing",36,-470.5536759481355
+2,Industry_Section,Construction,28,-546.8539785697437
+2,Industry_Section,Education,69,1158.4138935535843
+2,Industry_Section,Finance and insurance,25,-0.12151713379880448
+2,Industry_Section,Health and social work,35,895.9074033214038
+2,Industry_Section,Manufacturing,107,-203.48449320438226
+2,Industry_Section,Public administration and defence,62,1265.6057471493582
+2,Industry_Section,Transportation and storage,33,-205.68932880291743
+2,Industry_Section,"Wholesale and retail trade, vehicle repair",83,-480.7313952616246
+3,State,Johor,74,93.14642865080647
+3,State,Kedah,40,-348.5255831950533
+3,State,Kelantan,27,-174.34189814408586
+3,State,Kuala Lumpur,23,302.8350916555843
+3,State,Melaka,30,94.36241489756058
+3,State,Negeri Sembilan,36,-44.79812292714012
+3,State,Pahang,37,-60.01923625055481
+3,State,Perak,40,-171.90209224058123
+3,State,Pulau Pinang,35,40.59764852551389
+3,State,Sabah,56,-112.50927170663275
+3,State,Sarawak,70,75.2790918271977
+3,State,Selangor,64,497.53718079349267
+3,State,Terengganu,33,-148.87812992662668
+3,Strata,Rural,145,-195.68324175639077
+3,Strata,Urban,455,108.37285247006183
+3,Sex,Female,248,-237.10614640673026
+3,Sex,Male,352,163.29826033341058
+3,Age,25–34,168,-276.64916782577575
+3,Age,35–44,170,240.77458339288174
+3,Age,45–54,113,379.2618726038009
+3,Age,55+,63,305.86374897524337
+3,Age,≤24,86,-619.76951541504
+3,Ethnic_Group,Bumiputera,456,-42.61563123445908
+3,Ethnic_Group,Chinese,99,315.3578708948795
+3,Ethnic_Group,Indian,42,-4.064708172852604
+3,Marital_Status,1,202,-95.1884553815511
+3,Marital_Status,2,366,72.97971892559792
+3,Educational_Attainment,2,32,-259.2893507170307
+3,Educational_Attainment,3,337,-295.9933289947294
+3,Educational_Attainment,4,228,611.7403892619863
+3,Occupation_Group,Clerical Support Workers,81,-466.04384467701686
+3,Occupation_Group,Craft and Related Trades Workers,35,-442.0595850555591
+3,Occupation_Group,Elementary Occupations,68,-490.21014838045437
+3,Occupation_Group,Plant and Machine Operators,83,-411.93018999175285
+3,Occupation_Group,Professionals,103,1134.2751379048648
+3,Occupation_Group,Service and Sales Workers,126,-304.3812631210347
+3,Occupation_Group,Technicians and Associate Professionals,84,167.38476546695506
+3,Industry_Section,Accommodation and food services,44,-730.704631958284
+3,Industry_Section,Administrative and support services,32,-581.7429102154113
+3,Industry_Section,"Agriculture, forestry and fishing",36,-679.3205284749043
+3,Industry_Section,Construction,28,-677.9721460627821
+3,Industry_Section,Education,69,869.030430810862
+3,Industry_Section,Finance and insurance,25,-233.775225565342
+3,Industry_Section,Health and social work,35,717.7714177000886
+3,Industry_Section,Manufacturing,107,-366.2699694850461
+3,Industry_Section,Public administration and defence,62,1037.694676116555
+3,Industry_Section,Transportation and storage,33,-394.50262610931986
+3,Industry_Section,"Wholesale and retail trade, vehicle repair",83,-606.3294113997256
+4,State,Johor,74,99.97232798799708
+4,State,Kedah,40,-354.7821950796084
+4,State,Kelantan,27,-175.47015869795555
+4,State,Kuala Lumpur,23,308.28133110362603
+4,State,Melaka,30,104.26351201538684
+4,State,Negeri Sembilan,36,-51.362771439908016
+4,State,Pahang,37,-46.64178408347216
+4,State,Perak,40,-183.46307528781065
+4,State,Pulau Pinang,35,49.36216623015715
+4,State,Sabah,56,-115.83865417325867
+4,State,Sarawak,70,75.23253456034648
+4,State,Selangor,64,518.6012167842871
+4,State,Terengganu,33,-141.1294378955295
+4,Strata,Rural,145,-237.94103097441467
+4,Strata,Urban,455,77.95530288365316
+4,Sex,Female,248,-234.47010680299056
+4,Sex,Male,352,205.3091124323646
+4,Age,25–34,168,-251.93938964944596
+4,Age,35–44,170,220.37642411637336
+4,Age,45–54,113,333.17088154018677
+4,Age,55+,63,279.86216125591625
+4,Age,≤24,86,-608.6451680969841
+4,Ethnic_Group,Bumiputera,456,-75.00062557250659
+4,Ethnic_Group,Chinese,99,286.30255609543946
+4,Ethnic_Group,Indian,42,-29.811722744262024
+4,Marital_Status,1,202,-108.31616851646866
+4,Marital_Status,2,366,53.09933179832957
+4,Educational_Attainment,2,32,-196.48214563922593
+4,Educational_Attainment,3,337,-261.41957450772315
+4,Educational_Attainment,4,228,586.1584216791996
+4,Occupation_Group,Clerical Support Workers,81,-428.8255140014901
+4,Occupation_Group,Craft and Related Trades Workers,35,-403.7111948149521
+4,Occupation_Group,Elementary Occupations,68,-460.27328643618483
+4,Occupation_Group,Plant and Machine Operators,83,-393.0259690780716
+4,Occupation_Group,Professionals,103,1239.0940512728228
+4,Occupation_Group,Service and Sales Workers,126,-253.216551894565
+4,Occupation_Group,Technicians and Associate Professionals,84,236.16064060877952
+4,Industry_Section,Accommodation and food services,44,-668.8599764523786
+4,Industry_Section,Administrative and support services,32,-485.1746541403941
+4,Industry_Section,"Agriculture, forestry and fishing",36,-551.1646666540041
+4,Industry_Section,Construction,28,-576.1201381135608
+4,Industry_Section,Education,69,976.2234704708912
+4,Industry_Section,Finance and insurance,25,-109.14360735966005
+4,Industry_Section,Health and social work,35,845.518098347891
+4,Industry_Section,Manufacturing,107,-299.98237723019037
+4,Industry_Section,Public administration and defence,62,1166.411451506412
+4,Industry_Section,Transportation and storage,33,-378.54060770264715
+4,Industry_Section,"Wholesale and retail trade, vehicle repair",83,-529.4516076370043
+5,State,Johor,74,48.86080953216754
+5,State,Kedah,40,-409.04593937582365
+5,State,Kelantan,27,-231.45146342980976
+5,State,Kuala Lumpur,23,279.49191526608604
+5,State,Melaka,30,37.22612593750134
+5,State,Negeri Sembilan,36,-87.15649174747526
+5,State,Pahang,37,-115.67017802230183
+5,State,Perak,40,-251.86415541840725
+5,State,Pulau Pinang,35,13.21665091812836
+5,State,Sabah,56,-184.92606219419153
+5,State,Sarawak,70,23.083424358363743
+5,State,Selangor,64,518.7898569542529
+5,State,Terengganu,33,-206.23752830691913
+5,Strata,Rural,145,-266.95423915779304
+5,Strata,Urban,455,61.376732792604095
+5,Sex,Female,248,-247.86579868655284
+5,Sex,Male,352,209.70639761439787
+5,Age,25–34,168,-318.92795934604646
+5,Age,35–44,170,205.90535771181544
+5,Age,45–54,113,330.4785546165484
+5,Age,55+,63,260.2776820523201
+5,Age,≤24,86,-668.8421083728779
+5,Ethnic_Group,Bumiputera,456,-55.87597389794194
+5,Ethnic_Group,Chinese,99,320.5565196854573
+5,Ethnic_Group,Indian,42,-25.76998886357822
+5,Marital_Status,1,202,-122.65236577530253
+5,Marital_Status,2,366,60.453457589661234
+5,Educational_Attainment,2,32,-343.87098772665934
+5,Educational_Attainment,3,337,-378.21748185277767
+5,Educational_Attainment,4,228,490.0857753154113
+5,Occupation_Group,Clerical Support Workers,81,-585.0873974905963
+5,Occupation_Group,Craft and Related Trades Workers,35,-529.4989135544498
+5,Occupation_Group,Elementary Occupations,68,-583.106268243876
+5,Occupation_Group,Plant and Machine Operators,83,-496.1479289496974
+5,Occupation_Group,Professionals,103,1124.9002806143076
+5,Occupation_Group,Service and Sales Workers,126,-383.48276418114506
+5,Occupation_Group,Technicians and Associate Professionals,84,90.86567311632372
+5,Industry_Section,Accommodation and food services,44,-611.0963385032925
+5,Industry_Section,Administrative and support services,32,-459.44798662350456
+5,Industry_Section,"Agriculture, forestry and fishing",36,-525.3157237080711
+5,Industry_Section,Construction,28,-581.1547979820397
+5,Industry_Section,Education,69,1093.794868198125
+5,Industry_Section,Finance and insurance,25,3.0725604678183833
+5,Industry_Section,Health and social work,35,884.8061749692951
+5,Industry_Section,Manufacturing,107,-217.2426494565346
+5,Industry_Section,Public administration and defence,62,1243.1417947583739
+5,Industry_Section,Transportation and storage,33,-235.0441860004393
+5,Industry_Section,"Wholesale and retail trade, vehicle repair",83,-516.6583881227797

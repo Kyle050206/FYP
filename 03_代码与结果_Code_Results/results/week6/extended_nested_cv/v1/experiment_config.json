@@ -1,0 +1,177 @@
+{
+    "protocol": {
+        "experiment_id": "extended_nested_cv_v1",
+        "data_file": "fulldata.csv",
+        "target": "G8_Total_salaries_and_wages",
+        "excluded_columns": [
+            "G14_Total_salaries_and_wages_includes_overtime",
+            "Weight"
+        ],
+        "features": [
+            "State",
+            "Strata",
+            "Sex",
+            "Age",
+            "Ethnic_Group",
+            "Marital_Status",
+            "Educational_Attainment",
+            "Occupation_Group",
+            "Industry_Section"
+        ],
+        "test_size": 0.2,
+        "split_seed": 42,
+        "outer_folds": 5,
+        "outer_seed": 2026,
+        "inner_folds": 3,
+        "inner_seed": 2027,
+        "search_seed": 42,
+        "models": [
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "LightGBM",
+            "CatBoost"
+        ],
+        "target_options": [
+            "Original G8",
+            "ln(G8)"
+        ],
+        "primary_metric": "MAE",
+        "secondary_metrics": [
+            "RMSE",
+            "R2"
+        ],
+        "search_budget": {
+            "Decision Tree": 20,
+            "Random Forest": 24,
+            "XGBoost": 24,
+            "LightGBM": 24,
+            "CatBoost": 24
+        },
+        "n_jobs_search": 1
+    },
+    "search_spaces": {
+        "Decision Tree": {
+            "max_depth": [
+                6,
+                10,
+                16,
+                24,
+                null
+            ],
+            "min_samples_leaf": [
+                5,
+                10,
+                20,
+                40
+            ]
+        },
+        "Random Forest": {
+            "n_estimators": [
+                200,
+                400,
+                700
+            ],
+            "max_depth": [
+                12,
+                24,
+                null
+            ],
+            "min_samples_leaf": [
+                1,
+                3,
+                7,
+                15
+            ],
+            "max_features": [
+                0.5,
+                0.8,
+                1.0
+            ]
+        },
+        "XGBoost": {
+            "n_estimators": [
+                300,
+                600,
+                1000
+            ],
+            "learning_rate": {
+                "distribution": "loguniform",
+                "low": 0.015,
+                "high": 0.2
+            },
+            "max_depth": [
+                3,
+                5,
+                7
+            ],
+            "min_child_weight": [
+                1,
+                3,
+                10
+            ],
+            "subsample": [
+                0.7,
+                0.85,
+                1.0
+            ],
+            "colsample_bytree": [
+                0.7,
+                0.85,
+                1.0
+            ]
+        },
+        "LightGBM": {
+            "n_estimators": [
+                300,
+                600,
+                1000
+            ],
+            "learning_rate": {
+                "distribution": "loguniform",
+                "low": 0.015,
+                "high": 0.2
+            },
+            "num_leaves": [
+                15,
+                31,
+                63
+            ],
+            "min_child_samples": [
+                10,
+                30,
+                60
+            ],
+            "max_depth": [
+                -1,
+                8,
+                12
+            ]
+        },
+        "CatBoost": {
+            "iterations": [
+                300,
+                600,
+                900,
+                1200
+            ],
+            "depth": [
+                4,
+                6,
+                8,
+                10
+            ],
+            "learning_rate": {
+                "distribution": "loguniform",
+                "low": 0.015,
+                "high": 0.2
+            },
+            "l2_leaf_reg": {
+                "distribution": "loguniform",
+                "low": 0.5,
+                "high": 30.0
+            }
+        }
+    },
+    "data_sha256": "d3ac067eb3d19d4ba22e5b1a439b069f72a1c197afe4e76a8fb8d9324c457bdb"
+}

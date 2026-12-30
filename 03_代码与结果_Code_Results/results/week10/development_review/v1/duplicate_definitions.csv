@@ -1,0 +1,8 @@
+key,distinct,repeated_groups,rows_in_repeated_groups,excess,cross_fold_groups,cross_fold_rows,groups_with_multiple_wages
+all_15,21790,136,286,150,112,237,0
+all_except_weight,21771,154,323,169,126,266,0
+nonpay_13,21066,751,1625,874,614,1350,642
+nonpay_no_weight_12,20891,870,1919,1049,712,1601,755
+F0_9,19588,1798,4150,2352,1517,3575,1644
+F1_10,20104,1438,3274,1836,1200,2791,1297
+F1_plus_G8,21718,204,426,222,168,353,0

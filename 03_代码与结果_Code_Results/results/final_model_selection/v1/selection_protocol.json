@@ -1,0 +1,441 @@
+{
+  "development_rows": 21940,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "features": [
+    "State",
+    "Strata",
+    "Sex",
+    "Age",
+    "Ethnic_Group",
+    "Marital_Status",
+    "Educational_Attainment",
+    "Occupation_Group",
+    "Industry_Section"
+  ],
+  "categorical_features": [
+    "State",
+    "Strata",
+    "Sex",
+    "Ethnic_Group",
+    "Marital_Status",
+    "Occupation_Group",
+    "Industry_Section"
+  ],
+  "outer_seed": 2026,
+  "inner_seed": 2027,
+  "fit_seed": 42,
+  "selection_rule": "Lowest pooled equal-weight out-of-fold MAE in ringgit among the four arms.",
+  "tie_rule": "Use the fixed target/loss order and the recorded candidate order for exact ties.",
+  "arms": [
+    [
+      "Original G8",
+      "RMSE"
+    ],
+    [
+      "Original G8",
+      "MAE"
+    ],
+    [
+      "ln(G8)",
+      "RMSE"
+    ],
+    [
+      "ln(G8)",
+      "MAE"
+    ]
+  ],
+  "holdout_evaluated": false,
+  "shared_candidates_per_outer_fold": 10,
+  "candidates_by_fold": {
+    "1": [
+      {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      },
+      {
+        "depth": 8,
+        "iterations": 1200,
+        "l2_leaf_reg": 0.6017151754328816,
+        "learning_rate": 0.034839182064567396
+      },
+      {
+        "depth": 4,
+        "iterations": 300,
+        "l2_leaf_reg": 1.7376356936978747,
+        "learning_rate": 0.05839963009449298
+      },
+      {
+        "depth": 4,
+        "iterations": 600,
+        "l2_leaf_reg": 26.726711753181164,
+        "learning_rate": 0.1814619205685468
+      },
+      {
+        "depth": 6,
+        "iterations": 900,
+        "l2_leaf_reg": 11.745358019222596,
+        "learning_rate": 0.053899042900359254
+      },
+      {
+        "depth": 6,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.0657839740514352,
+        "learning_rate": 0.18484791881128212
+      },
+      {
+        "depth": 8,
+        "iterations": 900,
+        "l2_leaf_reg": 2.6834463202458125,
+        "learning_rate": 0.10617933530784308
+      },
+      {
+        "depth": 8,
+        "iterations": 300,
+        "l2_leaf_reg": 11.806957676577458,
+        "learning_rate": 0.025097717512337032
+      },
+      {
+        "depth": 10,
+        "iterations": 300,
+        "l2_leaf_reg": 26.06212427547429,
+        "learning_rate": 0.1217555454247222
+      },
+      {
+        "depth": 4,
+        "iterations": 900,
+        "l2_leaf_reg": 2.878741049780159,
+        "learning_rate": 0.01602087453711112
+      }
+    ],
+    "2": [
+      {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      },
+      {
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.9380132456492092,
+        "learning_rate": 0.017684407319803166
+      },
+      {
+        "depth": 4,
+        "iterations": 300,
+        "l2_leaf_reg": 1.7376356936978747,
+        "learning_rate": 0.05839963009449298
+      },
+      {
+        "depth": 4,
+        "iterations": 600,
+        "l2_leaf_reg": 26.726711753181164,
+        "learning_rate": 0.1814619205685468
+      },
+      {
+        "depth": 6,
+        "iterations": 900,
+        "l2_leaf_reg": 11.745358019222596,
+        "learning_rate": 0.053899042900359254
+      },
+      {
+        "depth": 6,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.0657839740514352,
+        "learning_rate": 0.18484791881128212
+      },
+      {
+        "depth": 8,
+        "iterations": 900,
+        "l2_leaf_reg": 2.6834463202458125,
+        "learning_rate": 0.10617933530784308
+      },
+      {
+        "depth": 8,
+        "iterations": 300,
+        "l2_leaf_reg": 11.806957676577458,
+        "learning_rate": 0.025097717512337032
+      },
+      {
+        "depth": 10,
+        "iterations": 300,
+        "l2_leaf_reg": 26.06212427547429,
+        "learning_rate": 0.1217555454247222
+      },
+      {
+        "depth": 4,
+        "iterations": 900,
+        "l2_leaf_reg": 2.878741049780159,
+        "learning_rate": 0.01602087453711112
+      }
+    ],
+    "3": [
+      {
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.9380132456492092,
+        "learning_rate": 0.017684407319803166
+      },
+      {
+        "depth": 8,
+        "iterations": 1200,
+        "l2_leaf_reg": 0.6017151754328816,
+        "learning_rate": 0.034839182064567396
+      },
+      {
+        "depth": 4,
+        "iterations": 300,
+        "l2_leaf_reg": 1.7376356936978747,
+        "learning_rate": 0.05839963009449298
+      },
+      {
+        "depth": 4,
+        "iterations": 600,
+        "l2_leaf_reg": 26.726711753181164,
+        "learning_rate": 0.1814619205685468
+      },
+      {
+        "depth": 6,
+        "iterations": 900,
+        "l2_leaf_reg": 11.745358019222596,
+        "learning_rate": 0.053899042900359254
+      },
+      {
+        "depth": 6,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.0657839740514352,
+        "learning_rate": 0.18484791881128212
+      },
+      {
+        "depth": 8,
+        "iterations": 900,
+        "l2_leaf_reg": 2.6834463202458125,
+        "learning_rate": 0.10617933530784308
+      },
+      {
+        "depth": 8,
+        "iterations": 300,
+        "l2_leaf_reg": 11.806957676577458,
+        "learning_rate": 0.025097717512337032
+      },
+      {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      },
+      {
+        "depth": 10,
+        "iterations": 300,
+        "l2_leaf_reg": 26.06212427547429,
+        "learning_rate": 0.1217555454247222
+      }
+    ],
+    "4": [
+      {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      },
+      {
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 19.323015557669205,
+        "learning_rate": 0.06064824517126411
+      },
+      {
+        "depth": 4,
+        "iterations": 300,
+        "l2_leaf_reg": 1.7376356936978747,
+        "learning_rate": 0.05839963009449298
+      },
+      {
+        "depth": 4,
+        "iterations": 600,
+        "l2_leaf_reg": 26.726711753181164,
+        "learning_rate": 0.1814619205685468
+      },
+      {
+        "depth": 6,
+        "iterations": 900,
+        "l2_leaf_reg": 11.745358019222596,
+        "learning_rate": 0.053899042900359254
+      },
+      {
+        "depth": 6,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.0657839740514352,
+        "learning_rate": 0.18484791881128212
+      },
+      {
+        "depth": 8,
+        "iterations": 900,
+        "l2_leaf_reg": 2.6834463202458125,
+        "learning_rate": 0.10617933530784308
+      },
+      {
+        "depth": 8,
+        "iterations": 300,
+        "l2_leaf_reg": 11.806957676577458,
+        "learning_rate": 0.025097717512337032
+      },
+      {
+        "depth": 10,
+        "iterations": 300,
+        "l2_leaf_reg": 26.06212427547429,
+        "learning_rate": 0.1217555454247222
+      },
+      {
+        "depth": 4,
+        "iterations": 900,
+        "l2_leaf_reg": 2.878741049780159,
+        "learning_rate": 0.01602087453711112
+      }
+    ],
+    "5": [
+      {
+        "depth": 10,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.9380132456492092,
+        "learning_rate": 0.017684407319803166
+      },
+      {
+        "depth": 4,
+        "iterations": 300,
+        "l2_leaf_reg": 1.7376356936978747,
+        "learning_rate": 0.05839963009449298
+      },
+      {
+        "depth": 4,
+        "iterations": 600,
+        "l2_leaf_reg": 26.726711753181164,
+        "learning_rate": 0.1814619205685468
+      },
+      {
+        "depth": 6,
+        "iterations": 900,
+        "l2_leaf_reg": 11.745358019222596,
+        "learning_rate": 0.053899042900359254
+      },
+      {
+        "depth": 6,
+        "iterations": 1200,
+        "l2_leaf_reg": 1.0657839740514352,
+        "learning_rate": 0.18484791881128212
+      },
+      {
+        "depth": 8,
+        "iterations": 900,
+        "l2_leaf_reg": 2.6834463202458125,
+        "learning_rate": 0.10617933530784308
+      },
+      {
+        "depth": 8,
+        "iterations": 300,
+        "l2_leaf_reg": 11.806957676577458,
+        "learning_rate": 0.025097717512337032
+      },
+      {
+        "depth": 10,
+        "iterations": 900,
+        "l2_leaf_reg": 2.761785222544812,
+        "learning_rate": 0.02666545132763778
+      },
+      {
+        "depth": 10,
+        "iterations": 300,
+        "l2_leaf_reg": 26.06212427547429,
+        "learning_rate": 0.1217555454247222
+      },
+      {
+        "depth": 4,
+        "iterations": 900,
+        "l2_leaf_reg": 2.878741049780159,
+        "learning_rate": 0.01602087453711112
+      }
+    ]
+  },
+  "final_candidates": [
+    {
+      "depth": 10,
+      "iterations": 1200,
+      "l2_leaf_reg": 1.9380132456492092,
+      "learning_rate": 0.017684407319803166
+    },
+    {
+      "depth": 10,
+      "iterations": 1200,
+      "l2_leaf_reg": 19.323015557669205,
+      "learning_rate": 0.06064824517126411
+    },
+    {
+      "depth": 10,
+      "iterations": 300,
+      "l2_leaf_reg": 26.06212427547429,
+      "learning_rate": 0.1217555454247222
+    },
+    {
+      "depth": 10,
+      "iterations": 900,
+      "l2_leaf_reg": 2.761785222544812,
+      "learning_rate": 0.02666545132763778
+    },
+    {
+      "depth": 4,
+      "iterations": 300,
+      "l2_leaf_reg": 1.7376356936978747,
+      "learning_rate": 0.05839963009449298
+    },
+    {
+      "depth": 4,
+      "iterations": 600,
+      "l2_leaf_reg": 26.726711753181164,
+      "learning_rate": 0.1814619205685468
+    },
+    {
+      "depth": 4,
+      "iterations": 900,
+      "l2_leaf_reg": 2.878741049780159,
+      "learning_rate": 0.01602087453711112
+    },
+    {
+      "depth": 6,
+      "iterations": 1200,
+      "l2_leaf_reg": 1.0657839740514352,
+      "learning_rate": 0.18484791881128212
+    },
+    {
+      "depth": 6,
+      "iterations": 900,
+      "l2_leaf_reg": 11.745358019222596,
+      "learning_rate": 0.053899042900359254
+    },
+    {
+      "depth": 8,
+      "iterations": 1200,
+      "l2_leaf_reg": 0.6017151754328816,
+      "learning_rate": 0.034839182064567396
+    },
+    {
+      "depth": 8,
+      "iterations": 300,
+      "l2_leaf_reg": 11.806957676577458,
+      "learning_rate": 0.025097717512337032
+    },
+    {
+      "depth": 8,
+      "iterations": 900,
+      "l2_leaf_reg": 2.6834463202458125,
+      "learning_rate": 0.10617933530784308
+    }
+  ],
+  "development_sha256": "17715dd51dbdf668cce1352df83ab6e029d42821d3d82bb8ad671dd5f6e527ab",
+  "setup_sha256": "bb0e3b87e1eac1661b2843fcaebcd1eef85e59a9493c6e6c1207949e0e618095",
+  "catboost_version": "1.2.10",
+  "runner_sha256": "ac1a4f0f4c598987441dc52ac23ab5bcc3b8be85e7c0c6cb3ed3287e1cd13ee7",
+  "earlier_comparison_sha256": "694702e7efc320d0dc32672d4c6cf6d9856b93a2bdff4beb865d371a366f267d"
+}

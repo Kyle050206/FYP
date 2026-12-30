@@ -1,0 +1,33 @@
+notebook 文件夹里有什么（按周次）
+
+一、每周的笔记本（.ipynb，双击在 PyCharm 里打开）
+  第03周  第03周_数据探索_01_data_exploration            看原始字段、缺失和工资分布
+          第03周_模型比较_02_ML_Model_Comparison         最早的模型比较（旧目标 G14）
+  第04周  Week4 machine learning  ★                      改用 G8 工资，第一次比较和 SHAP
+  第05周  week5_analysis  ★                              过拟合检查、取对数、收入分组
+  第06周  第06周_调参_week6                              决策树调参
+          week6_extended_nested_cv  ★                    嵌套交叉验证
+  第07周  第07周_CatBoost诊断_week7_catboost_diagnostics 高薪误差和换算偏差
+  第08周  week8_adaptive_model_tuning  ★                 自动调参
+          第08周_损失函数比较、第08周_训练轮数上限
+  第09周  误差诊断、加入变量比较、SHAP分析、加权评价、模型选择、导师反馈复核
+  第10周  第10周_最高证书检查、第10周_十变量复核         早期版本，用十个变量
+          week10_f0_baselines  ★                         正式实验：线性基准
+          week10_f0_pilot  ★                             正式实验：任务 6 试运行
+          week10_f0_study_review  ★                      正式实验：任务 7 到 9 的结果
+
+二、程序文件夹（全部保留英文名）
+  week10_f0          正式实验：九个变量的数据准备和线性模型
+  week10_f0_pilot    正式实验：任务 6
+  week10_f0_study    正式实验：任务 7 到 9（训练、比较、解释）
+  week11_checks      补充实验，以及论文的表和图
+                     run_thesis_figures.py 重画论文的图
+                     run_linear_report.py  线性方程的检查
+  week10_methods、week10_selection   第 10 周早期版本，用十个变量
+
+三、单独的 .py 文件
+  week8_…、week9_…、feedback_…、final_model_selection.py   同名笔记本用到的程序
+  run_task6.py、run_f0_study.py   启动第 10 周正式实验（会训练，平时不用跑）
+
+为什么有些没改成中文
+  带 ★ 的笔记本和所有 .py 会被别的程序按名字读取或核对，改名后就跑不动或核对不上。

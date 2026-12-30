@@ -1,0 +1,11 @@
+{
+    "Model": "CatBoost",
+    "Target": "ln(G8)",
+    "Best Params": {
+        "regressor__model__learning_rate": 0.05,
+        "regressor__model__l2_leaf_reg": 10,
+        "regressor__model__iterations": 600,
+        "regressor__model__depth": 8
+    },
+    "CV MAE": 755.2582892994997
+}

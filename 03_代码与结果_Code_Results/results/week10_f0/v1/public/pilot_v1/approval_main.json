@@ -1,0 +1,21 @@
+{
+  "main_curves": 72,
+  "checkpoints": 3672,
+  "fit_signature": "628acfb29258d9c5cffa6d218279a27fa063a944710ab227cf2d539fe8df8619",
+  "all_72_reloaded": true,
+  "max_staged_gap_rm": 1.3278622645884752e-09,
+  "max_staged_mae_gap_rm": 6.0254023992456496e-12,
+  "saved_before_stop": 2,
+  "skipped": 2,
+  "models_unchanged": true,
+  "duplicate_summary": 0,
+  "duplicate_stages": 0,
+  "elapsed_before_stop": 71.83701491355896,
+  "elapsed_after_resume": 1014.8883607387543,
+  "mode": "main",
+  "main_training_worker_seconds": 2998.6367938360054,
+  "one_shot_and_reload_worker_seconds": 2863.1716899909225,
+  "holdout_scored": false,
+  "outer_scored": false,
+  "full_search_started": false
+}

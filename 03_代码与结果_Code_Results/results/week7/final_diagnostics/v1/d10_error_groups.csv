@@ -1,0 +1,4 @@
+Error group,Records,Mean_actual,Mean_corrected_prediction
+At least 30% underpredicted,616,10476.446469909091,5008.188297978023
+Other,900,7789.063687646666,7103.110988986747
+Within 10% of actual,678,7491.404294672567,7426.898498767295

@@ -1,0 +1,3 @@
+view,reference,pairs,missed,severe,missed_severe,prediction_gap_rm,actual_gap_rm,median_wage_gap_pct,max_wage_gap_pct
+selected,XGBoost_log_L1,423,701,681,495,-3444.739150778478,22.35595003073296,0.2264519978116339,4.999765151295182
+joint,joint_primary,410,710,673,488,-3486.388343945982,14.525884980487906,0.19625112693438107,4.999765151295182

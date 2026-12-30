@@ -1,0 +1,3 @@
+Selected Model,Selected Target,Best Params,Selected Folds
+CatBoost,ln(G8),"{""regressor__model__depth"": 8, ""regressor__model__iterations"": 1200, ""regressor__model__l2_leaf_reg"": 0.6017151754328816, ""regressor__model__learning_rate"": 0.034839182064567396}",4
+CatBoost,ln(G8),"{""regressor__model__depth"": 10, ""regressor__model__iterations"": 300, ""regressor__model__l2_leaf_reg"": 1.6474773941090533, ""regressor__model__learning_rate"": 0.07317930514408802}",1

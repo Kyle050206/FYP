@@ -1,0 +1,42 @@
+{
+  "source_evidence": {
+    "notebook/week10_f0/__init__.py": "149ffe9a4fcf985a6f384c6600a8ef35395e46ed6f10ef2f628b233fbf7c2d3b",
+    "notebook/week10_f0/data.py": "82f285926867e405a9e5b3059c2dc4874f84a10de1f1440bbecae945b08b6353",
+    "notebook/week10_f0/protocol_config.json": "be5a211e5236e7523bd626e8f7d40489a04e2a5d6a9920ff7794a4c7e200b766",
+    "notebook/week10_f0_pilot/__init__.py": "f58c46150437f1084ddcd916ea96d36842419cb725b127be231f55c675ad3b44",
+    "notebook/week10_f0_pilot/cat_defaults.py": "aee7b5466c1ba3eb86247b815c58788e1177841fafde972bdc15f4bbd8950a9c",
+    "notebook/week10_f0_pilot/controller.py": "18acc3c9e15b15a30a8de758792162e0f25034c58bac7f542128b30c66ef54ae",
+    "notebook/week10_f0_pilot/core.py": "19cde57b47b17a1d72ccc97994d6b43d14adee3595dc1190a1e117c9b7a3abe5",
+    "notebook/week10_f0_pilot/direct.py": "656382ea7937250d83c9cced9af3ad2a78f6e7174a48eab084307dc35c98cf83",
+    "notebook/week10_f0_pilot/recipe.py": "d4ad54807ee62c0bb05e3f67fd05f5385f23f26556db7b9c4ea019232159cefa",
+    "notebook/week10_f0_pilot/replay.py": "cf51cf4312f8f6d1d0959c00b3a2a163130cdfe31c0a594c2bd3d6457fe3d678",
+    "notebook/week10_f0_pilot/review.py": "c4991b8e5b1d3eb767348e7613dc702ef78477441375725c7f223eb9f5aaf96f",
+    "requirements-week10-f0.txt": "5245335392ad7217a866c844ca6f60e0d99d0534d8108776852712cdf6a9e2d0",
+    "results/week10_f0/v1/public/pilot_v1/approval_all.json": "63d5d5afe7134b06f11700cc00aeb3d9b492085d57154860612a00682956c1cb",
+    "results/week10_f0/v1/public/pilot_v1/approval_main.json": "e5f540fa5ae4b46218aa78d41c0ef935b6a71c2c31a279e52d12d123408c4cf9",
+    "results/week10_f0/v1/public/pilot_v1/catboost_defaults.csv": "609bd3b2fcd92007e16a0e8298be4098ce531d0d76d4db22b7cc64173d0fa893",
+    "results/week10_f0/v1/public/pilot_v1/curves.csv": "2f3a993fcc11736a955f94872729e6394496620352b62daa364e90e0c2009156",
+    "results/week10_f0/v1/public/pilot_v1/direct_all.csv": "f1022dd9049f47412577b3b62c9dc60bfd47c7d28d7c341359d150b07df706b2",
+    "results/week10_f0/v1/public/pilot_v1/direct_audit.csv": "b554472cfa714820d87e9a1bdd2c87dfa1b05e92f976f861feea63009501f4b1",
+    "results/week10_f0/v1/public/pilot_v1/encoder_restore.csv": "64461dea0d42d501de3800a82a61de4c9556f8d2246671b0378184366cf48104",
+    "results/week10_f0/v1/public/pilot_v1/feature_audit.csv": "de65ac4c1426c2c933548be07b79b3881473c654ab29d5fd3795d0ddfd5520ae",
+    "results/week10_f0/v1/public/pilot_v1/forecast.csv": "a557610b5c66c180bed486df4dc9994ac76ca53df090efde927c352261b88c48",
+    "results/week10_f0/v1/public/pilot_v1/performance.csv": "b0edbf1c19a0a0ee5d1ab7f6d08db3bb2ccb8e3c70c247f357ecb708bc49d44c",
+    "results/week10_f0/v1/public/pilot_v1/performance_by_draw.csv": "2375c4d304ed8fed93a48991505149bb64287ab8ea7b27c94022d845ccde9c74",
+    "results/week10_f0/v1/public/pilot_v1/replay.csv": "e38f721c4f7bca856e916339a311f0e22ad1107c3ff40203679e4b4d5d71d9dd",
+    "results/week10_f0/v1/public/pilot_v1/resume_evidence.csv": "e941fcaa022e66fc004f882a585fb4754f7dee1ac8466331cede471b147e56dd",
+    "results/week10_f0/v1/public/pilot_v1/staged_scores.csv": "ded4857053862d0ef34a33a07b791be2bc38f9b277a2c70fbbb8899fb907a266",
+    "results/week10_f0/v1/public/pilot_v1/storage.json": "b9f903781c0ea69a7931874ce9f13555408fb65dab6a06d8934f755663f5f7b1"
+  },
+  "views": {
+    ".run/FYP_Week10_Pilot_Review.run.xml": "10fa5e9f7d4dd0219b5949ba478283213fc7a805458dc492b65e62ad3bd697c8",
+    ".run/Task_6_Run_3672_checks.run.xml": "cd3ca6307d01897f2576959da9b9a647fc0a7e848096e4a117c47fa44aeda54a",
+    "notebook/run_task6.py": "e4fe297d1d22306206ff43f91c5af3e6f7b4e1f96a325742171926a1f7289e1f",
+    "notebook/week10_f0_pilot.ipynb": "999285e7c1160acc22552e7646d3c313b034aab2fda29c3ab53ba4b7b4446441",
+    "notebook/week10_f0_pilot_review.py": "6815ac766532901eaa398110b85cb1f4c0c7eef7b63f486ff697c16c98b1275d",
+    "results/week10_f0/v1/public/pilot_v1/curve_time.png": "9c7bfa4739c0bca20ac5f9aed7b591a8d299950fc1b522c4714bd661069d8531"
+  },
+  "pilot_only": true,
+  "outer_validation_scored": false,
+  "holdout_access": false
+}

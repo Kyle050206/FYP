@@ -1,0 +1,12 @@
+figure,file,data,earlier_program
+4.1,figure_4_1_pay_distribution.png,results/week10_f0/v1/private/development_only.csv,"notebook/week5_analysis.ipynb, cell 17"
+4.2,figure_4_2_residual_checks.png,results/week11_checks/v1/public/linear_residual_bands.csv; results/week11_checks/v1/public/linear_balance.csv,notebook/week11_checks/linear_report.py
+4.3,figure_4_3_log_gain.png,results/week11_checks/v1/public/final/task7/scale_loss_contrasts.csv,notebook/week10_f0_study/figures.py
+4.4,figure_4_4_predicted_actual.png,results/week11_checks/v1/public/predicted_by_actual.csv,notebook/week11_checks/linear_report.py
+4.5,figure_4_5_deciles.png,results/week11_checks/v1/public/final/task9/deciles.csv,notebook/week10_f0_study/figures.py
+4.6,figure_4_6_contributions.png,results/week11_checks/v1/public/final/task9/feature_contributions.csv; results/week11_checks/v1/public/final/task9/pair_interactions.csv,notebook/week10_f0_study/figures.py
+4.7,figure_4_7_direction.png,results/week11_checks/v1/public/final/task9/feature_levels.csv,notebook/week10_f0_study/figures.py
+4.8,figure_4_8_matched_pairs.png,results/week11_checks/v1/public/final/task9/matched_contributions.csv,notebook/week10_f0_study/figures.py
+A.1,figure_A_1_deciles_selected_model.png,results/week11_checks/v1/public/final/task9/deciles.csv,notebook/week10_f0_study/figures.py
+A.2,figure_A_2_additive_models.png,results/week10_f0/v1/public/linear_scores.csv; results/week10_f0/v1/public/linear_contrasts.csv,"notebook/week10_f0_baselines.ipynb, cell 10"
+C.1,figure_C_1_conversion.png,results/week11_checks/v1/public/final/task8/pooled_sensitivity.csv,notebook/week10_f0_study/figures.py

@@ -1,0 +1,1994 @@
+{
+  "status": "DEVELOPMENT_ONLY",
+  "date_local": "2026-12-15",
+  "purpose": "2022 salary survey. Prospective nine-input comparison on existing development partitions.",
+  "execute": true,
+  "holdout_access": false,
+  "automatic_continuation": false,
+  "scope": {
+    "target": "G8_Total_salaries_and_wages",
+    "currency": "RM",
+    "population": "Employees represented in the 2022 development sample with nine inputs known. No time or causal extrapolation.",
+    "primary_estimand": "Absolute prediction error averaged over equally weighted development records.",
+    "secondary_estimand": "Survey-weighted error ratio for the observed records and supplied weights.",
+    "raw_predictor_allowlist": [
+      "State",
+      "Strata",
+      "Sex",
+      "Age",
+      "Ethnic_Group",
+      "Marital_Status",
+      "Educational_Attainment",
+      "Occupation_Group",
+      "Industry_Section"
+    ],
+    "nominal": [
+      "State",
+      "Strata",
+      "Sex",
+      "Ethnic_Group",
+      "Marital_Status",
+      "Occupation_Group",
+      "Industry_Section"
+    ],
+    "exclude_from_X": [
+      "Field_of_Study",
+      "Highest_Certificate_Obtained",
+      "G8_Total_salaries_and_wages",
+      "G14_Total_salaries_and_wages_includes_overtime",
+      "Weight",
+      "Citizenship",
+      "source_row_id",
+      "fold",
+      "wage_decile",
+      "Occupation_2D",
+      "Industry_2D"
+    ],
+    "mapping": "MASCO 2-digit major groups and MSIC 2008 sections per the supplied Word file, data dictionary and 23 October screenshots. No development codes above 96. Stop on an out-of-range code.",
+    "unseen": "Record unknown nominal levels. Use the training reference category in linear models, all-zero indicator block for one-hot trees, native handling for CatBoost. Reject unmapped raw codes, invalid education and unexpected missing inputs before training.",
+    "nonpositive_target": "Stop for source review. No silent exclusion, log offset or substitution.",
+    "isolation": "No earlier fitted objects, scores or caches enter the experiment."
+  },
+  "partitions": {
+    "development_n": 21940,
+    "dev_id_order_sha256": "22b7b278ea4f8e1684f849ef39928422e0c5783182f838aad1f700b695a5362b",
+    "seed_split": 42,
+    "seed_outer": 2026,
+    "seed_inner": 2027,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "scope_0": "Three-fold selection on all development records after the outer choices have been recorded.",
+    "digest": "SHA-256 of comma-separated source row indices in original development order, without spaces. Compared to Week 6 archived outer IDs and 18 recorded inner splits. Check again at execution.",
+    "inner_splits": [
+      {
+        "scope": 1,
+        "inner": 1,
+        "train_n": 11701,
+        "validation_n": 5851,
+        "outer_n": 4388,
+        "train_hash": "722a4d18b8ffd20b47aca168c3d8d18b0f50e1cbc87ab50be1476412cbb036cf",
+        "validation_hash": "0a6a6a0ada6d6a5bdff26086594ac76a525b751c165c58e01de511596d431acf",
+        "outer_hash": "5ccd13fb9566d960e6c5890701b61bba2c2957abf313be88953cc98ff6576782"
+      },
+      {
+        "scope": 1,
+        "inner": 2,
+        "train_n": 11701,
+        "validation_n": 5851,
+        "outer_n": 4388,
+        "train_hash": "a9d104af5e21d1e07e26446fab6c766d651f7c308d8fabf95e68aa339907ea25",
+        "validation_hash": "e1eb9f9164a08b108ba69f10dc3b1eac692d92f017dd00d8fcd12fecac96f52d",
+        "outer_hash": "5ccd13fb9566d960e6c5890701b61bba2c2957abf313be88953cc98ff6576782"
+      },
+      {
+        "scope": 1,
+        "inner": 3,
+        "train_n": 11702,
+        "validation_n": 5850,
+        "outer_n": 4388,
+        "train_hash": "2ce5f7f7d6238f8b37921b346e5c7d4be102d9b1ef8fd9b9937bbd6fcfd2daa3",
+        "validation_hash": "9b444fffe6f48f23039406e9db8447870ed4069c49f369bf5e5d8a65d6231fcd",
+        "outer_hash": "5ccd13fb9566d960e6c5890701b61bba2c2957abf313be88953cc98ff6576782"
+      },
+      {
+        "scope": 2,
+        "inner": 1,
+        "train_n": 11701,
+        "validation_n": 5851,
+        "outer_n": 4388,
+        "train_hash": "82827830adbc2dc3e8389e23a7ac11c99f318aa159340dc0e81d792e07dc35b1",
+        "validation_hash": "cd2efa10fc291941daa475941077060abb90db8d86d9499d0537917b822b4138",
+        "outer_hash": "0990534350905e7fd3450504403ab868c8df81a343bf63fced8eaa93045c28eb"
+      },
+      {
+        "scope": 2,
+        "inner": 2,
+        "train_n": 11701,
+        "validation_n": 5851,
+        "outer_n": 4388,
+        "train_hash": "a7e5614a42aeb05e6e7b822ca6b87aab4ccf4f0e11dd00b536ad41d5baae9c64",
+        "validation_hash": "6f89d75a45dcc5216ccfc508482a26aabcb4423bfbda529e263bfbeb06eb284f",
+        "outer_hash": "0990534350905e7fd3450504403ab868c8df81a343bf63fced8eaa93045c28eb"
+      },
+      {
+        "scope": 2,
+        "inner": 3,
+        "train_n": 11702,
+        "validation_n": 5850,
+        "outer_n": 4388,
+        "train_hash": "75a127ad5c313da298391b7ebf2813cacc9869beb2f503f9ac3865409f91314d",
+        "validation_hash": "18d8dac3f9b1f655be90749c77e37f7040d7c4d6978a9a46e89e37dca7b9fa48",
+        "outer_hash": "0990534350905e7fd3450504403ab868c8df81a343bf63fced8eaa93045c28eb"
+      },
+      {
+        "scope": 3,
+        "inner": 1,
+        "train_n": 11701,
+        "validation_n": 5851,
+        "outer_n": 4388,
+        "train_hash": "c443bc31dcd3b7e5f224e8c87b5842d454b6c4ce037d458414db3d650b22022e",
+        "validation_hash": "27543ec1329071569ff219da468d5f3bf4eb73979b693107fb2e1dddfcc0bf43",
+        "outer_hash": "877384be79c200622a187df747bbccf41004b07180e99dce130fe8aae43d106f"
+      },
+      {
+        "scope": 3,
+        "inner": 2,
+        "train_n": 11701,
+        "validation_n": 5851,
+        "outer_n": 4388,
+        "train_hash": "7124e2603d247e6c265e5070fb41adb50014037374e498c669f008662ebefe24",
+        "validation_hash": "1fec237d810c986b140a91bc7164a9b84ea3db7616c27060cb52fc251bd8e203",
+        "outer_hash": "877384be79c200622a187df747bbccf41004b07180e99dce130fe8aae43d106f"
+      },
+      {
+        "scope": 3,
+        "inner": 3,
+        "train_n": 11702,
+        "validation_n": 5850,
+        "outer_n": 4388,
+        "train_hash": "17bcef2808e0fbdee32dfd33c8a9c7807cf64c67aeb6981e2abe2de31f2d2597",
+        "validation_hash": "c179da1124e0e46667e120aa3db5c25249c5c767285a5f7cd8f2ab20e2306827",
+        "outer_hash": "877384be79c200622a187df747bbccf41004b07180e99dce130fe8aae43d106f"
+      },
+      {
+        "scope": 4,
+        "inner": 1,
+        "train_n": 11701,
+        "validation_n": 5851,
+        "outer_n": 4388,
+        "train_hash": "980950b7d474d5219fba46c5f244a9996eddf2b2de2c8b3d3e1d09b7566e129c",
+        "validation_hash": "5366b4ca69f0111d319e32e86d704dc336d6ffbbf55eaaef42a11a6a35aa0528",
+        "outer_hash": "2f8b2cb3bb6a3cfb4f1b7d70bacd6027a5366ff0b4b8a9cc2a3078bdfcaf8813"
+      },
+      {
+        "scope": 4,
+        "inner": 2,
+        "train_n": 11701,
+        "validation_n": 5851,
+        "outer_n": 4388,
+        "train_hash": "ea502112c9a4db7e3205c4f0524fbe1a215087b902cd33f5cc44be1793fabb47",
+        "validation_hash": "de7a039f53b3eda9aa053290157ee3c04ce4018d87c08e068691df0060d7ea4d",
+        "outer_hash": "2f8b2cb3bb6a3cfb4f1b7d70bacd6027a5366ff0b4b8a9cc2a3078bdfcaf8813"
+      },
+      {
+        "scope": 4,
+        "inner": 3,
+        "train_n": 11702,
+        "validation_n": 5850,
+        "outer_n": 4388,
+        "train_hash": "7c1f2fcb5238ae90ccc1907c8dd4ef282d79c0bc9a2f5c9f5af4d3baade22d0b",
+        "validation_hash": "0b52ca76ee4560ab5ec1fb3024595cc062baf30b45fd285bacc55b0698971d8c",
+        "outer_hash": "2f8b2cb3bb6a3cfb4f1b7d70bacd6027a5366ff0b4b8a9cc2a3078bdfcaf8813"
+      },
+      {
+        "scope": 5,
+        "inner": 1,
+        "train_n": 11701,
+        "validation_n": 5851,
+        "outer_n": 4388,
+        "train_hash": "84db49419671470c98cc929ac8756955385a86b4b03a7f817a8147f25e38112f",
+        "validation_hash": "474a6232949528d053b299d396fd771f9e582a5ba31c023d83220d60fa6f173b",
+        "outer_hash": "19bf087cc70722b107c617eae2bc173df848898b5563d0f1ce8a33b104bcb9c4"
+      },
+      {
+        "scope": 5,
+        "inner": 2,
+        "train_n": 11701,
+        "validation_n": 5851,
+        "outer_n": 4388,
+        "train_hash": "552c1ce776dc98272dfdbe1cee3eaad44454459eebb9478e2fc15c96ec1691aa",
+        "validation_hash": "dd4e717c815b648d44e593c03396b6226110863c23b454ec2e6654b36ea40861",
+        "outer_hash": "19bf087cc70722b107c617eae2bc173df848898b5563d0f1ce8a33b104bcb9c4"
+      },
+      {
+        "scope": 5,
+        "inner": 3,
+        "train_n": 11702,
+        "validation_n": 5850,
+        "outer_n": 4388,
+        "train_hash": "38ecbaf2159daf42954804f1a98b0209c7b519ec024066a469ecd141b20e2b30",
+        "validation_hash": "145f0957c01f0d8770e428a06e406b5d8cbc9e3a9c0c2725cb3dc1951088b616",
+        "outer_hash": "19bf087cc70722b107c617eae2bc173df848898b5563d0f1ce8a33b104bcb9c4"
+      },
+      {
+        "scope": 0,
+        "inner": 1,
+        "train_n": 14626,
+        "validation_n": 7314,
+        "outer_n": 0,
+        "train_hash": "2dd5e6dbc21f6871e802cd1d3d89db7d232433f75efb2d2e2436364f2ac034aa",
+        "validation_hash": "d61c2bb3a2dd14f8e8bef1f11f747db9206af07e5f9a1fd6c5bafc7cefddba46",
+        "outer_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "scope": 0,
+        "inner": 2,
+        "train_n": 14627,
+        "validation_n": 7313,
+        "outer_n": 0,
+        "train_hash": "f016cb7ec47e0276ea5a4b0da26fe9d0b877fc81a7b1153e1c0c5f7617bb5f49",
+        "validation_hash": "9b3da0ae8283098a39d04da9e35c6b69fa9224de16c00d1826b5115038e8b38e",
+        "outer_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "scope": 0,
+        "inner": 3,
+        "train_n": 14627,
+        "validation_n": 7313,
+        "outer_n": 0,
+        "train_hash": "9f1064c3e702f34a6f9dfbe1eab7ddfcb46afc1298be829bff533beb70092d83",
+        "validation_hash": "6ac58c249a118f7ca4a3ad652c6eb02d7c700df1d9ebd8a06c9779ca8a103afa",
+        "outer_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "source_rows": 27425,
+    "development_text_sha256": "6491d171489c9395dfb06e5aa58541348a4d738f5be64410d4fdf0b5b0fb3a7b",
+    "decile_sha256": "9c66d649a13575d5f404ee6170f436639a6d206775a03736590fe8c1c6bdbe2a",
+    "outer_manifest": {
+      "1": {
+        "train_sha256": "86f374a998699f57d0d9dca0615217c61a8265a0eafe3401c78e1f1519028298",
+        "validation_sha256": "5ccd13fb9566d960e6c5890701b61bba2c2957abf313be88953cc98ff6576782"
+      },
+      "2": {
+        "train_sha256": "613e1a5327699746cef79f1aff3f96dcfea5deeaa9df165da39da05e282d2faa",
+        "validation_sha256": "0990534350905e7fd3450504403ab868c8df81a343bf63fced8eaa93045c28eb"
+      },
+      "3": {
+        "train_sha256": "f484f1916f31fc39c7ec07d75b11df2ec01fdb0c0db729524d721b279f4ff00c",
+        "validation_sha256": "877384be79c200622a187df747bbccf41004b07180e99dce130fe8aae43d106f"
+      },
+      "4": {
+        "train_sha256": "0e41cbdb0d907bc1f8017ca9a6510da2c5923cfc17c0e143301c11e716530f21",
+        "validation_sha256": "2f8b2cb3bb6a3cfb4f1b7d70bacd6027a5366ff0b4b8a9cc2a3078bdfcaf8813"
+      },
+      "5": {
+        "train_sha256": "e1d03b88a294e1ef59931589bf47717e0bbb52c0156ab88741799c871259f0d5",
+        "validation_sha256": "19bf087cc70722b107c617eae2bc173df848898b5563d0f1ce8a33b104bcb9c4"
+      }
+    }
+  },
+  "analysis": {
+    "candidate_order": [
+      "Linear_raw_L2",
+      "Linear_raw_L1",
+      "Linear_log_L2",
+      "Linear_log_L1",
+      "CatBoost_raw_L2",
+      "CatBoost_raw_L1",
+      "CatBoost_log_L2",
+      "CatBoost_log_L1",
+      "XGBoost_raw_L2",
+      "XGBoost_raw_L1",
+      "XGBoost_log_L2",
+      "XGBoost_log_L1",
+      "LightGBM_raw_L2",
+      "LightGBM_raw_L1",
+      "LightGBM_log_L2",
+      "LightGBM_log_L1"
+    ],
+    "extra_reference": "Training median of G8 inside each training fold only.",
+    "linear": "L2 ordinary least squares. L1 unpenalised median regression via HiGHS dual simplex. Check rank, primal and dual objectives, convergence, unseen levels and finite predictions. Use intercept, mean-centred age in decades and its square, three education thresholds at 2, 3, 4 and seven training-only reference-coded nominal fields.",
+    "trees": "Age numeric. Educational_Attainment numeric ordered 1,2,3,4. No imposed monotonic response. The comparison covers the complete pipeline including encoding.",
+    "objectives": {
+      "CatBoost": {
+        "L1": "MAE",
+        "L2": "RMSE",
+        "encoding": "Seven original nominal columns marked categorical. Native handling."
+      },
+      "XGBoost": {
+        "L1": "reg:absoluteerror",
+        "L2": "reg:squarederror",
+        "encoding": "hist with dense fold-trained one-hot nominal fields. Zeros are explicit numeric values."
+      },
+      "LightGBM": {
+        "L1": "regression_l1",
+        "L2": "regression",
+        "encoding": "Dense fold-trained one-hot nominal fields. zero_as_missing=false."
+      }
+    },
+    "back_transform": "Direct exp for every log arm before computing each RM error. Raw arms unchanged. Record negative predictions. Report floor at zero as a sensitivity only. No outcome-dependent changes.",
+    "correction": "Outside 16-way selection. For each evaluated log-L2 arm keep the same outer training fit. Use only its training-side three-fold cross-fitted log predictions for factors. Compare direct exp, a global mean of exp(log G8 minus predicted log G8), and the same mean in groups split at the 20th, 40th, 60th and 80th percentiles of the training-side cross-fitted log predictions. Ties at a cutoff enter the higher bin. If cutoffs collapse or a training group is empty, flag it and revert to the global factor. Apply these cutoffs to predicted values only. Recompute selected training-side predictions if needed without storing every candidate's row-level outputs.",
+    "primary_rm_contrast": "Within each family calculate (raw L2 MAE - log L2 MAE) - (raw L1 MAE - log L1 MAE) on paired outer records. Report each fold, pooled result and the four components. An exploratory interaction motivated by Week 9.",
+    "matched_settings": "For each family report the same contrast from its four inner scores at identical draw and round. Keep the full predeclared grid, not just winners. Reused folds, settings and rounds are not independent experiments.",
+    "selection": "For each outer training portion separately, choose the unrounded minimum arithmetic mean of the three inner validation RM MAEs at a common checkpoint. Allow each arm its own choice. Jointly choose among the 16 arm winners on inner scores only.",
+    "ties": "Exact tie order by listed arm, fewer rounds, then smaller draw ID.",
+    "outer": "Record all frozen decisions before outer scoring. Save separate per-arm OOF and joint inner-selection OOF. Use one prediction per row and pool over rows. Never choose a deployment arm from the best outer table entry.",
+    "refit": "Repeat identical inner selection on all development observations once, then refit the selected specification. Keep this model separate from outer models and internal performance claims.",
+    "summaries": [
+      "MAE_RM",
+      "RMSE_RM",
+      "R2_on_RM",
+      "mean_prediction_minus_actual_RM",
+      "negative_count",
+      "survey_MAE_RM",
+      "survey_bias_RM",
+      "actual_D10_MAE_RM",
+      "actual_D10_bias_RM",
+      "share_at_least_30pct_underpredicted_in_actual_D10"
+    ],
+    "inference": "Display paired differences and spread over folds. Do not infer equivalence or independent significance from OOF rows or inner settings."
+  },
+  "search": {
+    "seed_fit": 42,
+    "n_draws_per_family": 48,
+    "blocks": [
+      24,
+      24
+    ],
+    "block_seeds": {
+      "CatBoost": [
+        42,
+        142
+      ],
+      "XGBoost": [
+        43,
+        143
+      ],
+      "LightGBM": [
+        44,
+        144
+      ]
+    },
+    "sampling": "Two separately seeded Latin hypercubes of size 24 per family, scipy.stats.qmc.LatinHypercube(d, seed=seed).random(24). Parameter order follows the space object. Use log uniform learning_rate and l2_leaf_reg, equal-width bins on listed discrete levels otherwise. The explicit draws below are definitive for this proposal.",
+    "paired": "Reuse the same family list on all four arms and all folds. Only the parameter numbers, never fitted results, match the archived first block.",
+    "space": {
+      "CatBoost": {
+        "learning_rate": [
+          0.015,
+          0.2
+        ],
+        "depth": [
+          4,
+          6,
+          8,
+          10
+        ],
+        "l2_leaf_reg": [
+          0.1,
+          30.0
+        ]
+      },
+      "XGBoost": {
+        "learning_rate": [
+          0.015,
+          0.2
+        ],
+        "max_depth": [
+          3,
+          5,
+          7
+        ],
+        "min_child_weight": [
+          1,
+          3,
+          10
+        ],
+        "subsample": [
+          0.7,
+          0.85,
+          1.0
+        ],
+        "colsample_bytree": [
+          0.7,
+          0.85,
+          1.0
+        ]
+      },
+      "LightGBM": {
+        "learning_rate": [
+          0.015,
+          0.2
+        ],
+        "max_depth": [
+          -1,
+          8,
+          12
+        ],
+        "num_leaves": [
+          15,
+          31,
+          63
+        ],
+        "min_child_samples": [
+          10,
+          30,
+          60
+        ]
+      }
+    },
+    "round_checkpoints": [
+      25,
+      50,
+      75,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600,
+      1700,
+      1800,
+      1900,
+      2000,
+      2100,
+      2200,
+      2300,
+      2400,
+      2500,
+      2600,
+      2700,
+      2800,
+      2900,
+      3000,
+      3100,
+      3200,
+      3300,
+      3400,
+      3500,
+      3600,
+      3700,
+      3800,
+      3900,
+      4000,
+      4100,
+      4200,
+      4300,
+      4400,
+      4500,
+      4600,
+      4700,
+      4800
+    ],
+    "max_rounds": 4800,
+    "prefix_budgets": [
+      24,
+      48
+    ],
+    "prefix_round_caps": [
+      1200,
+      2400,
+      4800
+    ],
+    "one_factor_sensitivities": [
+      [
+        24,
+        4800
+      ],
+      [
+        48,
+        1200
+      ],
+      [
+        48,
+        2400
+      ]
+    ],
+    "primary_budget": [
+      48,
+      4800
+    ],
+    "sensitivity_readout": "Re-select using restricted inner curves. For claims about generalisation of selection, refit the restricted joint choice on the same outer training portion if different. Do not switch the main result based on the sensitivity. No claim of global optimality.",
+    "grid_update": "Add 25, 50, 75 to the original 100-step grid for faster learners. Evaluate exact checkpoint numbers, not an implicit fixed interval. Check both grid endpoints. Flag a best checkpoint at either boundary.",
+    "prefix_check": "CatBoost train to the same horizon and trim to the required prefix. Verify equivalent staged and saved predictions. Check actual tree counts and shorter refits for the other families. Do not substitute repeated terminal scores as new trees.",
+    "storage": "One metrics checkpoint per fit. Private fold predictions, encoders and fitted models. Aggregate tables only in public.",
+    "planned_inner_curves": 10368,
+    "planned_inner_summary_slots": 528768,
+    "count_excludes": "linear fits, refits, verification, grouping, post-processing, survey and diagnostic work"
+  },
+  "diagnostics": {
+    "scope": "Link each row to its exact outer-fold model and encoder. Distinguish per-arm, joint-selection and all-development refit explanations. Separate mixed families. Use one RM reference scheme for cross-scale comparisons and check reconstruction.",
+    "subgroups": [
+      "State",
+      "Strata",
+      "Sex",
+      "Ethnic_Group",
+      "Industry_Section",
+      "Occupation_Group"
+    ],
+    "tail": "Actual and predicted wage deciles separately. Report ties and counts. A severe underestimate has prediction <= 0.70 * actual. Archive the old 374 pairs as historical. Rebuild rather than fix pair count when predictions change.",
+    "duplicate": "The main comparison keeps original folds. Group all-15 matches as a retrospective sensitivity, conditional on fixed settings. Nonpay-13 gives a different matching rule. Do not infer identity. No nested group-selection claim.",
+    "weighting": "Use only each outer fold's inner-selected arm and settings for paired weighted training. Normalise positive training weights to mean 1 within that training portion. Support linear and tree winners. Report both fits with equal and survey weights. No weighted-optimum claim.",
+    "test": "Closed. Later decision only after documented freeze. Historical use and overlaps must remain disclosed."
+  },
+  "archive_dependencies_for_reproduction": {
+    "numpy": "2.3.3",
+    "scipy": "1.18.1",
+    "pandas": "2.3.2",
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0"
+  },
+  "candidates": {
+    "CatBoost": [
+      {
+        "draw": 1,
+        "params": {
+          "depth": 10,
+          "l2_leaf_reg": 3.654225733330151,
+          "learning_rate": 0.029371165228239092
+        }
+      },
+      {
+        "draw": 2,
+        "params": {
+          "depth": 8,
+          "l2_leaf_reg": 0.41859729087968384,
+          "learning_rate": 0.13419159265578076
+        }
+      },
+      {
+        "draw": 3,
+        "params": {
+          "depth": 10,
+          "l2_leaf_reg": 29.10035003486681,
+          "learning_rate": 0.0697431387769174
+        }
+      },
+      {
+        "draw": 4,
+        "params": {
+          "depth": 6,
+          "l2_leaf_reg": 5.783442057417195,
+          "learning_rate": 0.046835751043849495
+        }
+      },
+      {
+        "draw": 5,
+        "params": {
+          "depth": 10,
+          "l2_leaf_reg": 21.288329736591088,
+          "learning_rate": 0.036962705437619814
+        }
+      },
+      {
+        "draw": 6,
+        "params": {
+          "depth": 6,
+          "l2_leaf_reg": 1.3451181930957499,
+          "learning_rate": 0.025107430016159872
+        }
+      },
+      {
+        "draw": 7,
+        "params": {
+          "depth": 6,
+          "l2_leaf_reg": 1.446491297366826,
+          "learning_rate": 0.11878103568372445
+        }
+      },
+      {
+        "draw": 8,
+        "params": {
+          "depth": 4,
+          "l2_leaf_reg": 0.16499018220446618,
+          "learning_rate": 0.15511993038533325
+        }
+      },
+      {
+        "draw": 9,
+        "params": {
+          "depth": 8,
+          "l2_leaf_reg": 16.692547801107782,
+          "learning_rate": 0.01536310387326799
+        }
+      },
+      {
+        "draw": 10,
+        "params": {
+          "depth": 4,
+          "l2_leaf_reg": 0.5691245106572519,
+          "learning_rate": 0.020637420412184238
+        }
+      },
+      {
+        "draw": 11,
+        "params": {
+          "depth": 8,
+          "l2_leaf_reg": 0.9965619880088473,
+          "learning_rate": 0.05054192772975219
+        }
+      },
+      {
+        "draw": 12,
+        "params": {
+          "depth": 10,
+          "l2_leaf_reg": 2.099993896689114,
+          "learning_rate": 0.03417483959818627
+        }
+      },
+      {
+        "draw": 13,
+        "params": {
+          "depth": 8,
+          "l2_leaf_reg": 5.385269888209375,
+          "learning_rate": 0.0831688464508294
+        }
+      },
+      {
+        "draw": 14,
+        "params": {
+          "depth": 4,
+          "l2_leaf_reg": 0.26922996350178663,
+          "learning_rate": 0.18605192783487437
+        }
+      },
+      {
+        "draw": 15,
+        "params": {
+          "depth": 4,
+          "l2_leaf_reg": 2.8993485797896916,
+          "learning_rate": 0.1664693980645804
+        }
+      },
+      {
+        "draw": 16,
+        "params": {
+          "depth": 4,
+          "l2_leaf_reg": 8.536798033967118,
+          "learning_rate": 0.10689231526210971
+        }
+      },
+      {
+        "draw": 17,
+        "params": {
+          "depth": 8,
+          "l2_leaf_reg": 0.15338877138277626,
+          "learning_rate": 0.06314155708597771
+        }
+      },
+      {
+        "draw": 18,
+        "params": {
+          "depth": 8,
+          "l2_leaf_reg": 0.22091847397696707,
+          "learning_rate": 0.060966040059975156
+        }
+      },
+      {
+        "draw": 19,
+        "params": {
+          "depth": 6,
+          "l2_leaf_reg": 0.11372269281593224,
+          "learning_rate": 0.021405640207656874
+        }
+      },
+      {
+        "draw": 20,
+        "params": {
+          "depth": 4,
+          "l2_leaf_reg": 11.283573848819438,
+          "learning_rate": 0.026956757478285447
+        }
+      },
+      {
+        "draw": 21,
+        "params": {
+          "depth": 10,
+          "l2_leaf_reg": 0.7423018420959967,
+          "learning_rate": 0.08741645317801822
+        }
+      },
+      {
+        "draw": 22,
+        "params": {
+          "depth": 6,
+          "l2_leaf_reg": 0.36487449719750265,
+          "learning_rate": 0.04064043651058573
+        }
+      },
+      {
+        "draw": 23,
+        "params": {
+          "depth": 10,
+          "l2_leaf_reg": 2.765709653328748,
+          "learning_rate": 0.09853349857212454
+        }
+      },
+      {
+        "draw": 24,
+        "params": {
+          "depth": 6,
+          "l2_leaf_reg": 13.34490459965826,
+          "learning_rate": 0.01775685878683234
+        }
+      },
+      {
+        "draw": 25,
+        "params": {
+          "learning_rate": 0.01856912175525771,
+          "depth": 10,
+          "l2_leaf_reg": 3.8419289762779614
+        }
+      },
+      {
+        "draw": 26,
+        "params": {
+          "learning_rate": 0.11708733810136682,
+          "depth": 6,
+          "l2_leaf_reg": 0.539464981099155
+        }
+      },
+      {
+        "draw": 27,
+        "params": {
+          "learning_rate": 0.0534412292182585,
+          "depth": 6,
+          "l2_leaf_reg": 1.594012236050885
+        }
+      },
+      {
+        "draw": 28,
+        "params": {
+          "learning_rate": 0.08028525168611261,
+          "depth": 10,
+          "l2_leaf_reg": 0.4356504605019148
+        }
+      },
+      {
+        "draw": 29,
+        "params": {
+          "learning_rate": 0.020241473508530495,
+          "depth": 4,
+          "l2_leaf_reg": 0.17103872022758018
+        }
+      },
+      {
+        "draw": 30,
+        "params": {
+          "learning_rate": 0.11319724261014567,
+          "depth": 6,
+          "l2_leaf_reg": 11.395816019618685
+        }
+      },
+      {
+        "draw": 31,
+        "params": {
+          "learning_rate": 0.02262368360620277,
+          "depth": 4,
+          "l2_leaf_reg": 15.545686314454073
+        }
+      },
+      {
+        "draw": 32,
+        "params": {
+          "learning_rate": 0.044993807404876136,
+          "depth": 10,
+          "l2_leaf_reg": 12.02150562498332
+        }
+      },
+      {
+        "draw": 33,
+        "params": {
+          "learning_rate": 0.03213324286081506,
+          "depth": 6,
+          "l2_leaf_reg": 0.9112234898571718
+        }
+      },
+      {
+        "draw": 34,
+        "params": {
+          "learning_rate": 0.0851271163258747,
+          "depth": 8,
+          "l2_leaf_reg": 2.4555210932664955
+        }
+      },
+      {
+        "draw": 35,
+        "params": {
+          "learning_rate": 0.1656813422673346,
+          "depth": 8,
+          "l2_leaf_reg": 0.2117934887716007
+        }
+      },
+      {
+        "draw": 36,
+        "params": {
+          "learning_rate": 0.02709070809117513,
+          "depth": 8,
+          "l2_leaf_reg": 0.1218182477736237
+        }
+      },
+      {
+        "draw": 37,
+        "params": {
+          "learning_rate": 0.17986937909418052,
+          "depth": 6,
+          "l2_leaf_reg": 24.02420661400525
+        }
+      },
+      {
+        "draw": 38,
+        "params": {
+          "learning_rate": 0.06344532346592824,
+          "depth": 4,
+          "l2_leaf_reg": 0.3239360580649092
+        }
+      },
+      {
+        "draw": 39,
+        "params": {
+          "learning_rate": 0.13324353641670172,
+          "depth": 10,
+          "l2_leaf_reg": 1.2128637221303935
+        }
+      },
+      {
+        "draw": 40,
+        "params": {
+          "learning_rate": 0.05635539662675023,
+          "depth": 4,
+          "l2_leaf_reg": 8.733271248787549
+        }
+      },
+      {
+        "draw": 41,
+        "params": {
+          "learning_rate": 0.07159324100529454,
+          "depth": 6,
+          "l2_leaf_reg": 2.877635356549449
+        }
+      },
+      {
+        "draw": 42,
+        "params": {
+          "learning_rate": 0.024784688900918856,
+          "depth": 8,
+          "l2_leaf_reg": 0.36074424937150434
+        }
+      },
+      {
+        "draw": 43,
+        "params": {
+          "learning_rate": 0.029775221543944214,
+          "depth": 10,
+          "l2_leaf_reg": 23.06580936724417
+        }
+      },
+      {
+        "draw": 44,
+        "params": {
+          "learning_rate": 0.1458693082168443,
+          "depth": 4,
+          "l2_leaf_reg": 6.349841734943558
+        }
+      },
+      {
+        "draw": 45,
+        "params": {
+          "learning_rate": 0.015351096622731293,
+          "depth": 8,
+          "l2_leaf_reg": 1.9862259443322459
+        }
+      },
+      {
+        "draw": 46,
+        "params": {
+          "learning_rate": 0.043658618670924895,
+          "depth": 4,
+          "l2_leaf_reg": 0.8420715486407386
+        }
+      },
+      {
+        "draw": 47,
+        "params": {
+          "learning_rate": 0.10236981188510666,
+          "depth": 10,
+          "l2_leaf_reg": 4.954484957929639
+        }
+      },
+      {
+        "draw": 48,
+        "params": {
+          "learning_rate": 0.038206286816486676,
+          "depth": 8,
+          "l2_leaf_reg": 0.1411099949185191
+        }
+      }
+    ],
+    "XGBoost": [
+      {
+        "draw": 1,
+        "params": {
+          "colsample_bytree": 0.7,
+          "learning_rate": 0.1348459138177637,
+          "max_depth": 3,
+          "min_child_weight": 1,
+          "subsample": 1.0
+        }
+      },
+      {
+        "draw": 2,
+        "params": {
+          "colsample_bytree": 1.0,
+          "learning_rate": 0.1021557525453497,
+          "max_depth": 5,
+          "min_child_weight": 3,
+          "subsample": 0.85
+        }
+      },
+      {
+        "draw": 3,
+        "params": {
+          "colsample_bytree": 1.0,
+          "learning_rate": 0.02083546110450632,
+          "max_depth": 3,
+          "min_child_weight": 1,
+          "subsample": 0.85
+        }
+      },
+      {
+        "draw": 4,
+        "params": {
+          "colsample_bytree": 1.0,
+          "learning_rate": 0.11654043261488312,
+          "max_depth": 7,
+          "min_child_weight": 10,
+          "subsample": 1.0
+        }
+      },
+      {
+        "draw": 5,
+        "params": {
+          "colsample_bytree": 1.0,
+          "learning_rate": 0.017663636445706326,
+          "max_depth": 7,
+          "min_child_weight": 3,
+          "subsample": 0.85
+        }
+      },
+      {
+        "draw": 6,
+        "params": {
+          "colsample_bytree": 0.7,
+          "learning_rate": 0.0936138770726026,
+          "max_depth": 7,
+          "min_child_weight": 1,
+          "subsample": 1.0
+        }
+      },
+      {
+        "draw": 7,
+        "params": {
+          "colsample_bytree": 1.0,
+          "learning_rate": 0.042731987656763414,
+          "max_depth": 5,
+          "min_child_weight": 3,
+          "subsample": 0.85
+        }
+      },
+      {
+        "draw": 8,
+        "params": {
+          "colsample_bytree": 0.85,
+          "learning_rate": 0.19744410945777452,
+          "max_depth": 3,
+          "min_child_weight": 1,
+          "subsample": 0.7
+        }
+      },
+      {
+        "draw": 9,
+        "params": {
+          "colsample_bytree": 0.7,
+          "learning_rate": 0.030532818903986025,
+          "max_depth": 3,
+          "min_child_weight": 3,
+          "subsample": 0.85
+        }
+      },
+      {
+        "draw": 10,
+        "params": {
+          "colsample_bytree": 0.85,
+          "learning_rate": 0.035252218001373195,
+          "max_depth": 3,
+          "min_child_weight": 1,
+          "subsample": 0.7
+        }
+      },
+      {
+        "draw": 11,
+        "params": {
+          "colsample_bytree": 0.85,
+          "learning_rate": 0.1254638239286479,
+          "max_depth": 7,
+          "min_child_weight": 1,
+          "subsample": 0.85
+        }
+      },
+      {
+        "draw": 12,
+        "params": {
+          "colsample_bytree": 0.7,
+          "learning_rate": 0.055707766088241684,
+          "max_depth": 7,
+          "min_child_weight": 1,
+          "subsample": 1.0
+        }
+      },
+      {
+        "draw": 13,
+        "params": {
+          "colsample_bytree": 1.0,
+          "learning_rate": 0.068988548934249,
+          "max_depth": 3,
+          "min_child_weight": 10,
+          "subsample": 0.85
+        }
+      },
+      {
+        "draw": 14,
+        "params": {
+          "colsample_bytree": 0.85,
+          "learning_rate": 0.06366154025145528,
+          "max_depth": 3,
+          "min_child_weight": 10,
+          "subsample": 0.7
+        }
+      },
+      {
+        "draw": 15,
+        "params": {
+          "colsample_bytree": 0.85,
+          "learning_rate": 0.15905021927318122,
+          "max_depth": 5,
+          "min_child_weight": 10,
+          "subsample": 0.7
+        }
+      },
+      {
+        "draw": 16,
+        "params": {
+          "colsample_bytree": 1.0,
+          "learning_rate": 0.026695706480762273,
+          "max_depth": 3,
+          "min_child_weight": 3,
+          "subsample": 1.0
+        }
+      },
+      {
+        "draw": 17,
+        "params": {
+          "colsample_bytree": 0.7,
+          "learning_rate": 0.1719616836627974,
+          "max_depth": 5,
+          "min_child_weight": 1,
+          "subsample": 0.7
+        }
+      },
+      {
+        "draw": 18,
+        "params": {
+          "colsample_bytree": 0.7,
+          "learning_rate": 0.01582711735139646,
+          "max_depth": 7,
+          "min_child_weight": 3,
+          "subsample": 0.85
+        }
+      },
+      {
+        "draw": 19,
+        "params": {
+          "colsample_bytree": 1.0,
+          "learning_rate": 0.049557903736009296,
+          "max_depth": 5,
+          "min_child_weight": 10,
+          "subsample": 1.0
+        }
+      },
+      {
+        "draw": 20,
+        "params": {
+          "colsample_bytree": 0.7,
+          "learning_rate": 0.07576968533841004,
+          "max_depth": 7,
+          "min_child_weight": 3,
+          "subsample": 0.7
+        }
+      },
+      {
+        "draw": 21,
+        "params": {
+          "colsample_bytree": 0.85,
+          "learning_rate": 0.019938848162403273,
+          "max_depth": 7,
+          "min_child_weight": 3,
+          "subsample": 0.7
+        }
+      },
+      {
+        "draw": 22,
+        "params": {
+          "colsample_bytree": 0.7,
+          "learning_rate": 0.04810880993050043,
+          "max_depth": 5,
+          "min_child_weight": 10,
+          "subsample": 1.0
+        }
+      },
+      {
+        "draw": 23,
+        "params": {
+          "colsample_bytree": 0.85,
+          "learning_rate": 0.03830221324949424,
+          "max_depth": 5,
+          "min_child_weight": 10,
+          "subsample": 0.7
+        }
+      },
+      {
+        "draw": 24,
+        "params": {
+          "colsample_bytree": 0.85,
+          "learning_rate": 0.02373643250376848,
+          "max_depth": 5,
+          "min_child_weight": 10,
+          "subsample": 1.0
+        }
+      },
+      {
+        "draw": 25,
+        "params": {
+          "learning_rate": 0.042212629425836444,
+          "max_depth": 3,
+          "min_child_weight": 10,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85
+        }
+      },
+      {
+        "draw": 26,
+        "params": {
+          "learning_rate": 0.13154358743567426,
+          "max_depth": 3,
+          "min_child_weight": 3,
+          "subsample": 1.0,
+          "colsample_bytree": 1.0
+        }
+      },
+      {
+        "draw": 27,
+        "params": {
+          "learning_rate": 0.017924216241647587,
+          "max_depth": 5,
+          "min_child_weight": 3,
+          "subsample": 0.7,
+          "colsample_bytree": 0.7
+        }
+      },
+      {
+        "draw": 28,
+        "params": {
+          "learning_rate": 0.061296507627692474,
+          "max_depth": 3,
+          "min_child_weight": 3,
+          "subsample": 1.0,
+          "colsample_bytree": 0.7
+        }
+      },
+      {
+        "draw": 29,
+        "params": {
+          "learning_rate": 0.02171250566524309,
+          "max_depth": 7,
+          "min_child_weight": 3,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85
+        }
+      },
+      {
+        "draw": 30,
+        "params": {
+          "learning_rate": 0.051682725008091256,
+          "max_depth": 7,
+          "min_child_weight": 1,
+          "subsample": 1.0,
+          "colsample_bytree": 0.7
+        }
+      },
+      {
+        "draw": 31,
+        "params": {
+          "learning_rate": 0.15599016593218257,
+          "max_depth": 7,
+          "min_child_weight": 1,
+          "subsample": 1.0,
+          "colsample_bytree": 0.85
+        }
+      },
+      {
+        "draw": 32,
+        "params": {
+          "learning_rate": 0.12618247386901518,
+          "max_depth": 3,
+          "min_child_weight": 3,
+          "subsample": 0.85,
+          "colsample_bytree": 1.0
+        }
+      },
+      {
+        "draw": 33,
+        "params": {
+          "learning_rate": 0.026194160273809202,
+          "max_depth": 5,
+          "min_child_weight": 3,
+          "subsample": 0.7,
+          "colsample_bytree": 0.85
+        }
+      },
+      {
+        "draw": 34,
+        "params": {
+          "learning_rate": 0.18463011703279622,
+          "max_depth": 7,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.85
+        }
+      },
+      {
+        "draw": 35,
+        "params": {
+          "learning_rate": 0.016153961429372626,
+          "max_depth": 5,
+          "min_child_weight": 1,
+          "subsample": 0.7,
+          "colsample_bytree": 0.85
+        }
+      },
+      {
+        "draw": 36,
+        "params": {
+          "learning_rate": 0.030687671254247647,
+          "max_depth": 5,
+          "min_child_weight": 3,
+          "subsample": 1.0,
+          "colsample_bytree": 1.0
+        }
+      },
+      {
+        "draw": 37,
+        "params": {
+          "learning_rate": 0.023589481269189652,
+          "max_depth": 7,
+          "min_child_weight": 1,
+          "subsample": 0.7,
+          "colsample_bytree": 1.0
+        }
+      },
+      {
+        "draw": 38,
+        "params": {
+          "learning_rate": 0.10007858709585683,
+          "max_depth": 5,
+          "min_child_weight": 1,
+          "subsample": 0.85,
+          "colsample_bytree": 1.0
+        }
+      },
+      {
+        "draw": 39,
+        "params": {
+          "learning_rate": 0.1781686624731473,
+          "max_depth": 3,
+          "min_child_weight": 1,
+          "subsample": 0.7,
+          "colsample_bytree": 1.0
+        }
+      },
+      {
+        "draw": 40,
+        "params": {
+          "learning_rate": 0.07143894250066471,
+          "max_depth": 3,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.85
+        }
+      },
+      {
+        "draw": 41,
+        "params": {
+          "learning_rate": 0.08647012997698975,
+          "max_depth": 7,
+          "min_child_weight": 10,
+          "subsample": 1.0,
+          "colsample_bytree": 0.7
+        }
+      },
+      {
+        "draw": 42,
+        "params": {
+          "learning_rate": 0.08285514685149975,
+          "max_depth": 3,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 1.0
+        }
+      },
+      {
+        "draw": 43,
+        "params": {
+          "learning_rate": 0.0609189062562822,
+          "max_depth": 7,
+          "min_child_weight": 10,
+          "subsample": 1.0,
+          "colsample_bytree": 0.7
+        }
+      },
+      {
+        "draw": 44,
+        "params": {
+          "learning_rate": 0.018667825196792647,
+          "max_depth": 5,
+          "min_child_weight": 1,
+          "subsample": 0.85,
+          "colsample_bytree": 1.0
+        }
+      },
+      {
+        "draw": 45,
+        "params": {
+          "learning_rate": 0.03761370516500915,
+          "max_depth": 5,
+          "min_child_weight": 10,
+          "subsample": 1.0,
+          "colsample_bytree": 0.7
+        }
+      },
+      {
+        "draw": 46,
+        "params": {
+          "learning_rate": 0.0467204485479056,
+          "max_depth": 5,
+          "min_child_weight": 10,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85
+        }
+      },
+      {
+        "draw": 47,
+        "params": {
+          "learning_rate": 0.11368813814683383,
+          "max_depth": 7,
+          "min_child_weight": 3,
+          "subsample": 0.85,
+          "colsample_bytree": 0.7
+        }
+      },
+      {
+        "draw": 48,
+        "params": {
+          "learning_rate": 0.03391517894933476,
+          "max_depth": 3,
+          "min_child_weight": 1,
+          "subsample": 0.85,
+          "colsample_bytree": 0.7
+        }
+      }
+    ],
+    "LightGBM": [
+      {
+        "draw": 1,
+        "params": {
+          "learning_rate": 0.11505958770315246,
+          "max_depth": 8,
+          "min_child_samples": 10,
+          "num_leaves": 31
+        }
+      },
+      {
+        "draw": 2,
+        "params": {
+          "learning_rate": 0.05995492635175702,
+          "max_depth": 12,
+          "min_child_samples": 60,
+          "num_leaves": 15
+        }
+      },
+      {
+        "draw": 3,
+        "params": {
+          "learning_rate": 0.017300937079965353,
+          "max_depth": 8,
+          "min_child_samples": 60,
+          "num_leaves": 63
+        }
+      },
+      {
+        "draw": 4,
+        "params": {
+          "learning_rate": 0.049489984294813376,
+          "max_depth": 12,
+          "min_child_samples": 10,
+          "num_leaves": 63
+        }
+      },
+      {
+        "draw": 5,
+        "params": {
+          "learning_rate": 0.16473333532214784,
+          "max_depth": 8,
+          "min_child_samples": 30,
+          "num_leaves": 31
+        }
+      },
+      {
+        "draw": 6,
+        "params": {
+          "learning_rate": 0.1580559610294142,
+          "max_depth": -1,
+          "min_child_samples": 10,
+          "num_leaves": 15
+        }
+      },
+      {
+        "draw": 7,
+        "params": {
+          "learning_rate": 0.03479652403309449,
+          "max_depth": -1,
+          "min_child_samples": 60,
+          "num_leaves": 15
+        }
+      },
+      {
+        "draw": 8,
+        "params": {
+          "learning_rate": 0.13439244692698718,
+          "max_depth": -1,
+          "min_child_samples": 30,
+          "num_leaves": 63
+        }
+      },
+      {
+        "draw": 9,
+        "params": {
+          "learning_rate": 0.040609035616947314,
+          "max_depth": 12,
+          "min_child_samples": 10,
+          "num_leaves": 31
+        }
+      },
+      {
+        "draw": 10,
+        "params": {
+          "learning_rate": 0.03563186336180867,
+          "max_depth": 12,
+          "min_child_samples": 10,
+          "num_leaves": 31
+        }
+      },
+      {
+        "draw": 11,
+        "params": {
+          "learning_rate": 0.04455738472300091,
+          "max_depth": 12,
+          "min_child_samples": 60,
+          "num_leaves": 31
+        }
+      },
+      {
+        "draw": 12,
+        "params": {
+          "learning_rate": 0.08249011770795274,
+          "max_depth": 12,
+          "min_child_samples": 10,
+          "num_leaves": 63
+        }
+      },
+      {
+        "draw": 13,
+        "params": {
+          "learning_rate": 0.07002088440479168,
+          "max_depth": 8,
+          "min_child_samples": 30,
+          "num_leaves": 63
+        }
+      },
+      {
+        "draw": 14,
+        "params": {
+          "learning_rate": 0.02484259445732769,
+          "max_depth": 8,
+          "min_child_samples": 60,
+          "num_leaves": 15
+        }
+      },
+      {
+        "draw": 15,
+        "params": {
+          "learning_rate": 0.02107015647409977,
+          "max_depth": -1,
+          "min_child_samples": 30,
+          "num_leaves": 63
+        }
+      },
+      {
+        "draw": 16,
+        "params": {
+          "learning_rate": 0.030502555263003456,
+          "max_depth": -1,
+          "min_child_samples": 30,
+          "num_leaves": 31
+        }
+      },
+      {
+        "draw": 17,
+        "params": {
+          "learning_rate": 0.09400244469782747,
+          "max_depth": -1,
+          "min_child_samples": 30,
+          "num_leaves": 15
+        }
+      },
+      {
+        "draw": 18,
+        "params": {
+          "learning_rate": 0.06496882649979437,
+          "max_depth": 12,
+          "min_child_samples": 10,
+          "num_leaves": 15
+        }
+      },
+      {
+        "draw": 19,
+        "params": {
+          "learning_rate": 0.09121832548820603,
+          "max_depth": -1,
+          "min_child_samples": 30,
+          "num_leaves": 63
+        }
+      },
+      {
+        "draw": 20,
+        "params": {
+          "learning_rate": 0.020644452072847562,
+          "max_depth": -1,
+          "min_child_samples": 30,
+          "num_leaves": 15
+        }
+      },
+      {
+        "draw": 21,
+        "params": {
+          "learning_rate": 0.026643089830546224,
+          "max_depth": 8,
+          "min_child_samples": 60,
+          "num_leaves": 15
+        }
+      },
+      {
+        "draw": 22,
+        "params": {
+          "learning_rate": 0.18028035862421365,
+          "max_depth": 12,
+          "min_child_samples": 60,
+          "num_leaves": 31
+        }
+      },
+      {
+        "draw": 23,
+        "params": {
+          "learning_rate": 0.12408742506557059,
+          "max_depth": 8,
+          "min_child_samples": 60,
+          "num_leaves": 63
+        }
+      },
+      {
+        "draw": 24,
+        "params": {
+          "learning_rate": 0.015915601009725378,
+          "max_depth": 8,
+          "min_child_samples": 10,
+          "num_leaves": 31
+        }
+      },
+      {
+        "draw": 25,
+        "params": {
+          "learning_rate": 0.147953898594176,
+          "max_depth": 8,
+          "num_leaves": 15,
+          "min_child_samples": 10
+        }
+      },
+      {
+        "draw": 26,
+        "params": {
+          "learning_rate": 0.034451733331454355,
+          "max_depth": 12,
+          "num_leaves": 63,
+          "min_child_samples": 60
+        }
+      },
+      {
+        "draw": 27,
+        "params": {
+          "learning_rate": 0.04660326658795229,
+          "max_depth": -1,
+          "num_leaves": 15,
+          "min_child_samples": 10
+        }
+      },
+      {
+        "draw": 28,
+        "params": {
+          "learning_rate": 0.11452880737285225,
+          "max_depth": 12,
+          "num_leaves": 63,
+          "min_child_samples": 10
+        }
+      },
+      {
+        "draw": 29,
+        "params": {
+          "learning_rate": 0.16397059200205358,
+          "max_depth": 8,
+          "num_leaves": 31,
+          "min_child_samples": 30
+        }
+      },
+      {
+        "draw": 30,
+        "params": {
+          "learning_rate": 0.18493133123452257,
+          "max_depth": -1,
+          "num_leaves": 15,
+          "min_child_samples": 60
+        }
+      },
+      {
+        "draw": 31,
+        "params": {
+          "learning_rate": 0.017362663986920514,
+          "max_depth": -1,
+          "num_leaves": 31,
+          "min_child_samples": 30
+        }
+      },
+      {
+        "draw": 32,
+        "params": {
+          "learning_rate": 0.040369909215807236,
+          "max_depth": -1,
+          "num_leaves": 31,
+          "min_child_samples": 30
+        }
+      },
+      {
+        "draw": 33,
+        "params": {
+          "learning_rate": 0.05512743991527355,
+          "max_depth": -1,
+          "num_leaves": 63,
+          "min_child_samples": 60
+        }
+      },
+      {
+        "draw": 34,
+        "params": {
+          "learning_rate": 0.028423200156991638,
+          "max_depth": 8,
+          "num_leaves": 63,
+          "min_child_samples": 10
+        }
+      },
+      {
+        "draw": 35,
+        "params": {
+          "learning_rate": 0.025179311330021586,
+          "max_depth": -1,
+          "num_leaves": 31,
+          "min_child_samples": 10
+        }
+      },
+      {
+        "draw": 36,
+        "params": {
+          "learning_rate": 0.0293617761431829,
+          "max_depth": 8,
+          "num_leaves": 31,
+          "min_child_samples": 30
+        }
+      },
+      {
+        "draw": 37,
+        "params": {
+          "learning_rate": 0.052200968637955106,
+          "max_depth": 12,
+          "num_leaves": 63,
+          "min_child_samples": 60
+        }
+      },
+      {
+        "draw": 38,
+        "params": {
+          "learning_rate": 0.01986263597599155,
+          "max_depth": 12,
+          "num_leaves": 31,
+          "min_child_samples": 60
+        }
+      },
+      {
+        "draw": 39,
+        "params": {
+          "learning_rate": 0.07081076862160632,
+          "max_depth": -1,
+          "num_leaves": 15,
+          "min_child_samples": 30
+        }
+      },
+      {
+        "draw": 40,
+        "params": {
+          "learning_rate": 0.13918449409628003,
+          "max_depth": -1,
+          "num_leaves": 31,
+          "min_child_samples": 30
+        }
+      },
+      {
+        "draw": 41,
+        "params": {
+          "learning_rate": 0.036577723261796,
+          "max_depth": 12,
+          "num_leaves": 15,
+          "min_child_samples": 60
+        }
+      },
+      {
+        "draw": 42,
+        "params": {
+          "learning_rate": 0.06534257846619236,
+          "max_depth": 12,
+          "num_leaves": 63,
+          "min_child_samples": 30
+        }
+      },
+      {
+        "draw": 43,
+        "params": {
+          "learning_rate": 0.0211931928136755,
+          "max_depth": 12,
+          "num_leaves": 63,
+          "min_child_samples": 60
+        }
+      },
+      {
+        "draw": 44,
+        "params": {
+          "learning_rate": 0.09980856838567055,
+          "max_depth": 8,
+          "num_leaves": 15,
+          "min_child_samples": 30
+        }
+      },
+      {
+        "draw": 45,
+        "params": {
+          "learning_rate": 0.07976175204652411,
+          "max_depth": 8,
+          "num_leaves": 63,
+          "min_child_samples": 10
+        }
+      },
+      {
+        "draw": 46,
+        "params": {
+          "learning_rate": 0.11745066874672068,
+          "max_depth": 8,
+          "num_leaves": 15,
+          "min_child_samples": 10
+        }
+      },
+      {
+        "draw": 47,
+        "params": {
+          "learning_rate": 0.09270070903399663,
+          "max_depth": 12,
+          "num_leaves": 31,
+          "min_child_samples": 10
+        }
+      },
+      {
+        "draw": 48,
+        "params": {
+          "learning_rate": 0.015062271232364371,
+          "max_depth": 8,
+          "num_leaves": 15,
+          "min_child_samples": 60
+        }
+      }
+    ]
+  },
+  "version": "F0-20261215-v1",
+  "crosswalk": {
+    "occupation": [
+      [
+        1,
+        3,
+        "Armed Forces"
+      ],
+      [
+        11,
+        16,
+        "Managers"
+      ],
+      [
+        21,
+        29,
+        "Professionals"
+      ],
+      [
+        31,
+        37,
+        "Technicians and Associate Professionals"
+      ],
+      [
+        41,
+        44,
+        "Clerical Support Workers"
+      ],
+      [
+        51,
+        54,
+        "Service and Sales Workers"
+      ],
+      [
+        61,
+        63,
+        "Skilled Agricultural Workers"
+      ],
+      [
+        71,
+        76,
+        "Craft and Related Trades Workers"
+      ],
+      [
+        81,
+        83,
+        "Plant and Machine Operators"
+      ],
+      [
+        91,
+        96,
+        "Elementary Occupations"
+      ]
+    ],
+    "industry": [
+      [
+        1,
+        3,
+        "A"
+      ],
+      [
+        5,
+        9,
+        "B"
+      ],
+      [
+        10,
+        33,
+        "C"
+      ],
+      [
+        35,
+        35,
+        "D"
+      ],
+      [
+        36,
+        39,
+        "E"
+      ],
+      [
+        41,
+        43,
+        "F"
+      ],
+      [
+        45,
+        47,
+        "G"
+      ],
+      [
+        49,
+        53,
+        "H"
+      ],
+      [
+        55,
+        56,
+        "I"
+      ],
+      [
+        58,
+        63,
+        "J"
+      ],
+      [
+        64,
+        66,
+        "K"
+      ],
+      [
+        68,
+        68,
+        "L"
+      ],
+      [
+        69,
+        75,
+        "M"
+      ],
+      [
+        77,
+        82,
+        "N"
+      ],
+      [
+        84,
+        84,
+        "O"
+      ],
+      [
+        85,
+        85,
+        "P"
+      ],
+      [
+        86,
+        88,
+        "Q"
+      ],
+      [
+        90,
+        93,
+        "R"
+      ],
+      [
+        94,
+        96,
+        "S"
+      ]
+    ]
+  },
+  "references": {
+    "classification.docx": "5c7dc1b09afa6515c94545f9735d406a1716e034f4519ca38394d4855a2f987a",
+    "record_layout.xlsx": "f09c318c40f24ba2d3b0fba42f8963e1817ee4bd0add0812536ad52aaf62ec9c",
+    "masco_oct23": "75836df449145cca568ee12b07cb72642c47f4c2e7332d2a23abec9017e51277",
+    "msic_oct23": "562542c8be7c5d76e34eb23e72329cd2c8ac26b7f36ff6813c4e4b111174f6cc"
+  }
+}

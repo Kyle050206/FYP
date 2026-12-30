@@ -1,0 +1,109 @@
+{
+  "development_rows": 21940,
+  "outer_folds": 5,
+  "d10_rows": 2194,
+  "holdout_evaluated": false,
+  "model": "CatBoostRegressor",
+  "target": "ln(G8)",
+  "training_loss": "RMSE",
+  "back_transform": "exp",
+  "random_seed": 42,
+  "fit_threads": 1,
+  "feature_sets": {
+    "F0": [
+      "State",
+      "Strata",
+      "Sex",
+      "Age",
+      "Ethnic_Group",
+      "Marital_Status",
+      "Educational_Attainment",
+      "Occupation_Group",
+      "Industry_Section"
+    ],
+    "F1": [
+      "State",
+      "Strata",
+      "Sex",
+      "Age",
+      "Ethnic_Group",
+      "Marital_Status",
+      "Educational_Attainment",
+      "Occupation_Group",
+      "Industry_Section",
+      "Highest_Certificate_Obtained"
+    ],
+    "F2": [
+      "State",
+      "Strata",
+      "Sex",
+      "Age",
+      "Ethnic_Group",
+      "Marital_Status",
+      "Educational_Attainment",
+      "Occupation_Group",
+      "Industry_Section",
+      "Field_of_Study"
+    ],
+    "F3": [
+      "State",
+      "Strata",
+      "Sex",
+      "Age",
+      "Ethnic_Group",
+      "Marital_Status",
+      "Educational_Attainment",
+      "Occupation_Group",
+      "Industry_Section",
+      "Highest_Certificate_Obtained",
+      "Field_of_Study"
+    ]
+  },
+  "missing_category": "<unrecorded>",
+  "baseline": "Week 8 fixed predictions",
+  "archived_settings_sha256": "5b2ca10db9578bdb27a45694367c359e1a014e60ee7fc82aa09cde015840aec6",
+  "archived_predictions_sha256": "e806b5ef96d261e0e69d89218b1ece70838d14e7262859f8f982bec0854e9138",
+  "settings_by_fold": {
+    "1": {
+      "depth": 8,
+      "iterations": 1200,
+      "l2_leaf_reg": 0.6017151754328816,
+      "learning_rate": 0.034839182064567396
+    },
+    "2": {
+      "depth": 10,
+      "iterations": 1200,
+      "l2_leaf_reg": 1.9380132456492092,
+      "learning_rate": 0.017684407319803166
+    },
+    "3": {
+      "depth": 8,
+      "iterations": 1200,
+      "l2_leaf_reg": 0.6017151754328816,
+      "learning_rate": 0.034839182064567396
+    },
+    "4": {
+      "depth": 10,
+      "iterations": 1200,
+      "l2_leaf_reg": 19.323015557669205,
+      "learning_rate": 0.06064824517126411
+    },
+    "5": {
+      "depth": 10,
+      "iterations": 1200,
+      "l2_leaf_reg": 1.9380132456492092,
+      "learning_rate": 0.017684407319803166
+    }
+  },
+  "loader_setup_sha256": "bb0e3b87e1eac1661b2843fcaebcd1eef85e59a9493c6e6c1207949e0e618095",
+  "development_sha256": "17715dd51dbdf668cce1352df83ab6e029d42821d3d82bb8ad671dd5f6e527ab",
+  "extra_features_sha256": "4bb9acd51d86b60de7efbfa8aa0a0521048389ec16a0cfc7e0da0fe757ccc675",
+  "script_sha256": "bc2f44ed3d0dab6696c1ef35c931b10e07936ab5fcc09627742bb2b4a0e86522",
+  "versions": {
+    "catboost": "1.2.10",
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "scikit-learn": "1.9.1"
+  },
+  "oof_sha256": "5d688aff95b91278c9b650b182d85a6d30f2d9d2cb4d6bded42b3ff2728fc15d"
+}

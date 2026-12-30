@@ -1,0 +1,633 @@
+{
+  "version": "F1-unified-v1",
+  "eligible_inputs": [
+    "State",
+    "Strata",
+    "Sex",
+    "Age",
+    "Ethnic_Group",
+    "Marital_Status",
+    "Educational_Attainment",
+    "Occupation_Group",
+    "Industry_Section",
+    "Highest_Certificate_Obtained"
+  ],
+  "categorical": [
+    "State",
+    "Strata",
+    "Sex",
+    "Ethnic_Group",
+    "Marital_Status",
+    "Occupation_Group",
+    "Industry_Section",
+    "Highest_Certificate_Obtained"
+  ],
+  "target": "G8_Total_salaries_and_wages",
+  "development_rows": 21940,
+  "holdout_evaluated": false,
+  "data_digest": "6491d171489c9395dfb06e5aa58541348a4d738f5be64410d4fdf0b5b0fb3a7b",
+  "outer_seed": 2026,
+  "inner_seed": 2027,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "seed": 42,
+  "source_order": "Original Week 6, verified by training and validation hashes",
+  "objective": "Lowest unrounded arithmetic mean of three validation MAEs in RM. Each record equally weighted within fold.",
+  "comparison": "One selection per arm plus one joint selection across linear and boosting methods within each training partition.",
+  "exact_ties": "Listed arm order, fewer rounds, lower candidate identifier.",
+  "outer_use": "Evaluation only. Reapply the same three-fold selection on all development records for deployment.",
+  "sampling": "24 Latin hypercube draws per family. Learning rate and leaf regularisation are log-uniform. Other axes are discrete.",
+  "sampling_seeds": {
+    "CatBoost": 42,
+    "XGBoost": 43,
+    "LightGBM": 44
+  },
+  "space": {
+    "CatBoost": {
+      "learning_rate": [
+        0.015,
+        0.2
+      ],
+      "depth": [
+        4,
+        6,
+        8,
+        10
+      ],
+      "l2_leaf_reg": [
+        0.1,
+        30.0
+      ]
+    },
+    "XGBoost": {
+      "learning_rate": [
+        0.015,
+        0.2
+      ],
+      "max_depth": [
+        3,
+        5,
+        7
+      ],
+      "min_child_weight": [
+        1,
+        3,
+        10
+      ],
+      "subsample": [
+        0.7,
+        0.85,
+        1.0
+      ],
+      "colsample_bytree": [
+        0.7,
+        0.85,
+        1.0
+      ]
+    },
+    "LightGBM": {
+      "learning_rate": [
+        0.015,
+        0.2
+      ],
+      "max_depth": [
+        -1,
+        8,
+        12
+      ],
+      "num_leaves": [
+        15,
+        31,
+        63
+      ],
+      "min_child_samples": [
+        10,
+        30,
+        60
+      ]
+    }
+  },
+  "parameters": {
+    "CatBoost": [
+      {
+        "learning_rate": 0.029371165228239092,
+        "depth": 10,
+        "l2_leaf_reg": 3.654225733330151
+      },
+      {
+        "learning_rate": 0.13419159265578076,
+        "depth": 8,
+        "l2_leaf_reg": 0.41859729087968384
+      },
+      {
+        "learning_rate": 0.0697431387769174,
+        "depth": 10,
+        "l2_leaf_reg": 29.10035003486681
+      },
+      {
+        "learning_rate": 0.046835751043849495,
+        "depth": 6,
+        "l2_leaf_reg": 5.783442057417195
+      },
+      {
+        "learning_rate": 0.036962705437619814,
+        "depth": 10,
+        "l2_leaf_reg": 21.288329736591088
+      },
+      {
+        "learning_rate": 0.025107430016159872,
+        "depth": 6,
+        "l2_leaf_reg": 1.3451181930957499
+      },
+      {
+        "learning_rate": 0.11878103568372445,
+        "depth": 6,
+        "l2_leaf_reg": 1.446491297366826
+      },
+      {
+        "learning_rate": 0.15511993038533325,
+        "depth": 4,
+        "l2_leaf_reg": 0.16499018220446618
+      },
+      {
+        "learning_rate": 0.01536310387326799,
+        "depth": 8,
+        "l2_leaf_reg": 16.692547801107782
+      },
+      {
+        "learning_rate": 0.020637420412184238,
+        "depth": 4,
+        "l2_leaf_reg": 0.5691245106572519
+      },
+      {
+        "learning_rate": 0.05054192772975219,
+        "depth": 8,
+        "l2_leaf_reg": 0.9965619880088473
+      },
+      {
+        "learning_rate": 0.03417483959818627,
+        "depth": 10,
+        "l2_leaf_reg": 2.099993896689114
+      },
+      {
+        "learning_rate": 0.0831688464508294,
+        "depth": 8,
+        "l2_leaf_reg": 5.385269888209375
+      },
+      {
+        "learning_rate": 0.18605192783487437,
+        "depth": 4,
+        "l2_leaf_reg": 0.26922996350178663
+      },
+      {
+        "learning_rate": 0.1664693980645804,
+        "depth": 4,
+        "l2_leaf_reg": 2.8993485797896916
+      },
+      {
+        "learning_rate": 0.10689231526210971,
+        "depth": 4,
+        "l2_leaf_reg": 8.536798033967118
+      },
+      {
+        "learning_rate": 0.06314155708597771,
+        "depth": 8,
+        "l2_leaf_reg": 0.15338877138277626
+      },
+      {
+        "learning_rate": 0.060966040059975156,
+        "depth": 8,
+        "l2_leaf_reg": 0.22091847397696707
+      },
+      {
+        "learning_rate": 0.021405640207656874,
+        "depth": 6,
+        "l2_leaf_reg": 0.11372269281593224
+      },
+      {
+        "learning_rate": 0.026956757478285447,
+        "depth": 4,
+        "l2_leaf_reg": 11.283573848819438
+      },
+      {
+        "learning_rate": 0.08741645317801822,
+        "depth": 10,
+        "l2_leaf_reg": 0.7423018420959967
+      },
+      {
+        "learning_rate": 0.04064043651058573,
+        "depth": 6,
+        "l2_leaf_reg": 0.36487449719750265
+      },
+      {
+        "learning_rate": 0.09853349857212454,
+        "depth": 10,
+        "l2_leaf_reg": 2.765709653328748
+      },
+      {
+        "learning_rate": 0.01775685878683234,
+        "depth": 6,
+        "l2_leaf_reg": 13.34490459965826
+      }
+    ],
+    "XGBoost": [
+      {
+        "learning_rate": 0.1348459138177637,
+        "max_depth": 3,
+        "min_child_weight": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 0.7
+      },
+      {
+        "learning_rate": 0.1021557525453497,
+        "max_depth": 5,
+        "min_child_weight": 3,
+        "subsample": 0.85,
+        "colsample_bytree": 1.0
+      },
+      {
+        "learning_rate": 0.02083546110450632,
+        "max_depth": 3,
+        "min_child_weight": 1,
+        "subsample": 0.85,
+        "colsample_bytree": 1.0
+      },
+      {
+        "learning_rate": 0.11654043261488312,
+        "max_depth": 7,
+        "min_child_weight": 10,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      {
+        "learning_rate": 0.017663636445706326,
+        "max_depth": 7,
+        "min_child_weight": 3,
+        "subsample": 0.85,
+        "colsample_bytree": 1.0
+      },
+      {
+        "learning_rate": 0.0936138770726026,
+        "max_depth": 7,
+        "min_child_weight": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 0.7
+      },
+      {
+        "learning_rate": 0.042731987656763414,
+        "max_depth": 5,
+        "min_child_weight": 3,
+        "subsample": 0.85,
+        "colsample_bytree": 1.0
+      },
+      {
+        "learning_rate": 0.19744410945777452,
+        "max_depth": 3,
+        "min_child_weight": 1,
+        "subsample": 0.7,
+        "colsample_bytree": 0.85
+      },
+      {
+        "learning_rate": 0.030532818903986025,
+        "max_depth": 3,
+        "min_child_weight": 3,
+        "subsample": 0.85,
+        "colsample_bytree": 0.7
+      },
+      {
+        "learning_rate": 0.035252218001373195,
+        "max_depth": 3,
+        "min_child_weight": 1,
+        "subsample": 0.7,
+        "colsample_bytree": 0.85
+      },
+      {
+        "learning_rate": 0.1254638239286479,
+        "max_depth": 7,
+        "min_child_weight": 1,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85
+      },
+      {
+        "learning_rate": 0.055707766088241684,
+        "max_depth": 7,
+        "min_child_weight": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 0.7
+      },
+      {
+        "learning_rate": 0.068988548934249,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.85,
+        "colsample_bytree": 1.0
+      },
+      {
+        "learning_rate": 0.06366154025145528,
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "subsample": 0.7,
+        "colsample_bytree": 0.85
+      },
+      {
+        "learning_rate": 0.15905021927318122,
+        "max_depth": 5,
+        "min_child_weight": 10,
+        "subsample": 0.7,
+        "colsample_bytree": 0.85
+      },
+      {
+        "learning_rate": 0.026695706480762273,
+        "max_depth": 3,
+        "min_child_weight": 3,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      {
+        "learning_rate": 0.1719616836627974,
+        "max_depth": 5,
+        "min_child_weight": 1,
+        "subsample": 0.7,
+        "colsample_bytree": 0.7
+      },
+      {
+        "learning_rate": 0.01582711735139646,
+        "max_depth": 7,
+        "min_child_weight": 3,
+        "subsample": 0.85,
+        "colsample_bytree": 0.7
+      },
+      {
+        "learning_rate": 0.049557903736009296,
+        "max_depth": 5,
+        "min_child_weight": 10,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      {
+        "learning_rate": 0.07576968533841004,
+        "max_depth": 7,
+        "min_child_weight": 3,
+        "subsample": 0.7,
+        "colsample_bytree": 0.7
+      },
+      {
+        "learning_rate": 0.019938848162403273,
+        "max_depth": 7,
+        "min_child_weight": 3,
+        "subsample": 0.7,
+        "colsample_bytree": 0.85
+      },
+      {
+        "learning_rate": 0.04810880993050043,
+        "max_depth": 5,
+        "min_child_weight": 10,
+        "subsample": 1.0,
+        "colsample_bytree": 0.7
+      },
+      {
+        "learning_rate": 0.03830221324949424,
+        "max_depth": 5,
+        "min_child_weight": 10,
+        "subsample": 0.7,
+        "colsample_bytree": 0.85
+      },
+      {
+        "learning_rate": 0.02373643250376848,
+        "max_depth": 5,
+        "min_child_weight": 10,
+        "subsample": 1.0,
+        "colsample_bytree": 0.85
+      }
+    ],
+    "LightGBM": [
+      {
+        "learning_rate": 0.11505958770315246,
+        "max_depth": 8,
+        "num_leaves": 31,
+        "min_child_samples": 10
+      },
+      {
+        "learning_rate": 0.05995492635175702,
+        "max_depth": 12,
+        "num_leaves": 15,
+        "min_child_samples": 60
+      },
+      {
+        "learning_rate": 0.017300937079965353,
+        "max_depth": 8,
+        "num_leaves": 63,
+        "min_child_samples": 60
+      },
+      {
+        "learning_rate": 0.049489984294813376,
+        "max_depth": 12,
+        "num_leaves": 63,
+        "min_child_samples": 10
+      },
+      {
+        "learning_rate": 0.16473333532214784,
+        "max_depth": 8,
+        "num_leaves": 31,
+        "min_child_samples": 30
+      },
+      {
+        "learning_rate": 0.1580559610294142,
+        "max_depth": -1,
+        "num_leaves": 15,
+        "min_child_samples": 10
+      },
+      {
+        "learning_rate": 0.03479652403309449,
+        "max_depth": -1,
+        "num_leaves": 15,
+        "min_child_samples": 60
+      },
+      {
+        "learning_rate": 0.13439244692698718,
+        "max_depth": -1,
+        "num_leaves": 63,
+        "min_child_samples": 30
+      },
+      {
+        "learning_rate": 0.040609035616947314,
+        "max_depth": 12,
+        "num_leaves": 31,
+        "min_child_samples": 10
+      },
+      {
+        "learning_rate": 0.03563186336180867,
+        "max_depth": 12,
+        "num_leaves": 31,
+        "min_child_samples": 10
+      },
+      {
+        "learning_rate": 0.04455738472300091,
+        "max_depth": 12,
+        "num_leaves": 31,
+        "min_child_samples": 60
+      },
+      {
+        "learning_rate": 0.08249011770795274,
+        "max_depth": 12,
+        "num_leaves": 63,
+        "min_child_samples": 10
+      },
+      {
+        "learning_rate": 0.07002088440479168,
+        "max_depth": 8,
+        "num_leaves": 63,
+        "min_child_samples": 30
+      },
+      {
+        "learning_rate": 0.02484259445732769,
+        "max_depth": 8,
+        "num_leaves": 15,
+        "min_child_samples": 60
+      },
+      {
+        "learning_rate": 0.02107015647409977,
+        "max_depth": -1,
+        "num_leaves": 63,
+        "min_child_samples": 30
+      },
+      {
+        "learning_rate": 0.030502555263003456,
+        "max_depth": -1,
+        "num_leaves": 31,
+        "min_child_samples": 30
+      },
+      {
+        "learning_rate": 0.09400244469782747,
+        "max_depth": -1,
+        "num_leaves": 15,
+        "min_child_samples": 30
+      },
+      {
+        "learning_rate": 0.06496882649979437,
+        "max_depth": 12,
+        "num_leaves": 15,
+        "min_child_samples": 10
+      },
+      {
+        "learning_rate": 0.09121832548820603,
+        "max_depth": -1,
+        "num_leaves": 63,
+        "min_child_samples": 30
+      },
+      {
+        "learning_rate": 0.020644452072847562,
+        "max_depth": -1,
+        "num_leaves": 15,
+        "min_child_samples": 30
+      },
+      {
+        "learning_rate": 0.026643089830546224,
+        "max_depth": 8,
+        "num_leaves": 15,
+        "min_child_samples": 60
+      },
+      {
+        "learning_rate": 0.18028035862421365,
+        "max_depth": 12,
+        "num_leaves": 31,
+        "min_child_samples": 60
+      },
+      {
+        "learning_rate": 0.12408742506557059,
+        "max_depth": 8,
+        "num_leaves": 63,
+        "min_child_samples": 60
+      },
+      {
+        "learning_rate": 0.015915601009725378,
+        "max_depth": 8,
+        "num_leaves": 31,
+        "min_child_samples": 10
+      }
+    ]
+  },
+  "rounds": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900,
+    1000,
+    1100,
+    1200,
+    1300,
+    1400,
+    1500,
+    1600,
+    1700,
+    1800,
+    1900,
+    2000,
+    2100,
+    2200,
+    2300,
+    2400
+  ],
+  "refit_rounds": "CatBoost uses the 2400-round trajectory truncated to the selected prefix. XGBoost and LightGBM use the selected length, verified against staged predictions.",
+  "default_changes": "Prefix pilot detected CatBoost max_ctr_complexity differing between 100 and 200 rounds. Use a common training horizon.",
+  "training_weights": false,
+  "candidate_order": [
+    "Training median",
+    "OLS G8 (linear age)",
+    "OLS log (linear age)",
+    "OLS G8",
+    "OLS log, exp",
+    "OLS log, Duan",
+    "OLS log, cross-fit Duan",
+    "Median regression G8",
+    "Median regression log, exp",
+    "CatBoost_raw_L2",
+    "CatBoost_raw_L1",
+    "CatBoost_log_L2",
+    "CatBoost_log_L1",
+    "XGBoost_raw_L2",
+    "XGBoost_raw_L1",
+    "XGBoost_log_L2",
+    "XGBoost_log_L1",
+    "LightGBM_raw_L2",
+    "LightGBM_raw_L1",
+    "LightGBM_log_L2",
+    "LightGBM_log_L1"
+  ],
+  "targets": [
+    "raw",
+    "log"
+  ],
+  "losses": [
+    "L2",
+    "L1"
+  ],
+  "back_transform": "exp for log boosted predictions. No smearing in the boosted grid.",
+  "duplicate_policy": "Keep original folds and all rows. Repeat grouped sensitivity for the chosen boosting specification.",
+  "survey_check": "Unweighted selection. Match each selected-arm fold setting and only change training weights, scaled to mean one.",
+  "versions": {
+    "numpy": "2.3.3",
+    "scipy": "1.18.1",
+    "pandas": "2.3.2",
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0"
+  },
+  "python": "3.13.7",
+  "code": {
+    "protocol.py": "1730a958361e5b943203132e9d2c5a41891d8f6076dfb1f8a02a30c186853743",
+    "engine.py": "e85adc9fd169ee86d5dbafc816a14bf45886af39a03b2b6b8288bf2c35c1264c",
+    "search.py": "d94b14149e6459041a39e4ed17765017a3778b02061fbbe7becde62583b2fbe5",
+    "week10_features.json": "4315768dd2e93d33ae55b1b69c5d5afdb30d10587461d5070379bc188949f7f5",
+    "data.py": "b83d68363a93f0ec6eee4fce84bac5ab2b62cc1c33d26c08834dbf83d89d3bfa",
+    "linear.py": "74c2723bd1c838161f7361724c2ca52107c0b9b60d213c8399ab6b1227e2b056",
+    "duplicates.py": "541fbde73b2db3a2ce1d8f4a69194f8ed05c53ef267aa9fb94c551f9a57da85f",
+    "archive.json": "1f7ce0556d06ca67bd16adf2bc517d9f4ecf4ab488564cd1dce31e4f930347df"
+  }
+}

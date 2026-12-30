@@ -1,0 +1,16 @@
+{
+  "n_curves": 10368,
+  "planned_checkpoints": 528768,
+  "pilot_model_mib": 1664.2027521133423,
+  "pilot_metric_json_mib": 0.28835201263427734,
+  "pilot_allocated_model_mib": 1664.33984375,
+  "pilot_allocated_json_mib": 0.46875,
+  "public_scores_mib": 0.25259971618652344,
+  "full_metric_json_mib": 41.52268981933594,
+  "full_allocated_json_mib": 67.5,
+  "full_score_csv_mib": 36.374359130859375,
+  "full_if_all_models_gib": 234.02851201593876,
+  "free_gib_at_review": 14.40578842163086,
+  "largest_model_mib": 79.47260284423828,
+  "largest_worker_mib": 424.65625
+}

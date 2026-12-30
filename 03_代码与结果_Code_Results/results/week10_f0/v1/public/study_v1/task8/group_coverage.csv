@@ -1,0 +1,3 @@
+key,distinct,repeated_groups,rows_in_groups,excess,largest,cross_groups,cross_rows,different_wages,cross_groups_after,cross_rows_after
+all_15,21790,136,286,150,4,112,237,0,0,0
+nonpay_13,21066,751,1625,874,8,614,1350,642,533,1178

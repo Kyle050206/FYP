@@ -1,0 +1,35 @@
+{
+  "scope": "Week 10 development comparison, 2022 survey, G8 as the target",
+  "primary": "F1-add",
+  "baseline": "F0",
+  "sensitivity": "F1-replace",
+  "inputs": [
+    "State", "Strata", "Sex", "Age", "Ethnic_Group", "Marital_Status",
+    "Educational_Attainment", "Occupation_Group", "Industry_Section",
+    "Highest_Certificate_Obtained"
+  ],
+  "numeric": ["Age"],
+  "ordinal": ["Educational_Attainment"],
+  "categorical": [
+    "State", "Strata", "Sex", "Ethnic_Group", "Marital_Status", "Occupation_Group",
+    "Industry_Section", "Highest_Certificate_Obtained"
+  ],
+  "certificate_codes": {
+    "1": "UPSR or equivalent",
+    "2": "PT3/PMR/SRP or equivalent",
+    "3": "SPM or equivalent",
+    "4": "STPM or equivalent",
+    "5": "Certificate",
+    "6": "Diploma",
+    "7": "Degree",
+    "8": "No certificate",
+    "9": "Not applicable (no formal education)"
+  },
+  "certificate_source": "DOSM Record Layout SGU 2022r, page 2, variable 9. Codes 01-09 appear as 1-9 in the CSV.",
+  "prediction_assumption": "Highest certificate already obtained is supplied with the other survey characteristics at prediction time.",
+  "target": "G8_Total_salaries_and_wages",
+  "selection_metric": "equal-weight MAE in RM",
+  "fit": "CatBoost, absolute loss on ln(G8), exp back-transform, archived F0 settings per fold",
+  "final_model_selected": false,
+  "holdout_evaluated": false
+}

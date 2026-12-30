@@ -1,0 +1,17 @@
+# Survey records, employee-level results and fitted models stay on the local computer
+data/
+**/private/
+fulldata*
+*predictions*.csv
+*.joblib
+*.cbm
+*.npz
+*.sqlite3
+.venv*/
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+*.zip
+*.docx
+*.pdf

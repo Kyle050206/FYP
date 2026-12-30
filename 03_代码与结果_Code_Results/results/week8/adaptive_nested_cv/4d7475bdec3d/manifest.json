@@ -1,0 +1,64 @@
+{
+  "notebook_sha256": "411cf229be5425202b99865c34a2bfa50f9e592ea26359595499a6ffc0ac984e",
+  "week6_setup_sha256": "bb0e3b87e1eac1661b2843fcaebcd1eef85e59a9493c6e6c1207949e0e618095",
+  "development_sha256": "17715dd51dbdf668cce1352df83ab6e029d42821d3d82bb8ad671dd5f6e527ab",
+  "data_scope": "archived development row IDs only",
+  "development_rows": 21940,
+  "models": [
+    "Decision Tree",
+    "Random Forest",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost"
+  ],
+  "targets": [
+    "Original G8",
+    "ln(G8)"
+  ],
+  "versions": {
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "optuna": "5.1.0",
+    "matplotlib": "3.10.6"
+  },
+  "architecture": "arm64",
+  "search_seeds": [
+    3444837047,
+    2669555309,
+    2046530742
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "model_seed": 42,
+  "target_name": "G8_Total_salaries_and_wages",
+  "features": [
+    "State",
+    "Strata",
+    "Sex",
+    "Age",
+    "Ethnic_Group",
+    "Marital_Status",
+    "Educational_Attainment",
+    "Occupation_Group",
+    "Industry_Section"
+  ],
+  "selection_metric": "Mean inner three-fold MAE in original RM",
+  "seconds_per_job": 363,
+  "archived_candidate_seconds": {
+    "Decision Tree": 0.14411652088165283,
+    "Random Forest": 30.179383754730225,
+    "XGBoost": 0.9629876613616943,
+    "LightGBM": 1.3521074056625366,
+    "CatBoost": 20.261025428771973
+  },
+  "learning_rate_reference_scales": {
+    "XGBoost": 0.05453154275080273,
+    "LightGBM": 0.07232203616274815,
+    "CatBoost": 0.05589346893430826
+  }
+}
